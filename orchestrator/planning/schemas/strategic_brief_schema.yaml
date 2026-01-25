@@ -1,0 +1,204 @@
+# STRATEGIC_BRIEF.yaml Schema Definition
+# Version: 1.0.0
+# Purpose: Structured handoff from Strategist to Atomizer
+
+# This schema defines the format for the Strategic Brief - the output
+# of the Strategist agent when a phase is ready to proceed (status: GO).
+
+---
+$schema: "http://json-schema.org/draft-07/schema#"
+title: "Strategic Brief"
+description: "Structured output from Strategist agent for phase planning"
+type: object
+
+required:
+  - phase
+  - status
+  - alignment_check
+  - prerequisites
+  - risks
+  - decisions_made
+  - user_questions
+  - definition_of_done
+
+properties:
+  phase:
+    type: string
+    description: "Phase identifier and name"
+    pattern: "^PHASE-\\d{3}:.*$"
+    examples:
+      - "PHASE-011: Planning Loops"
+
+  status:
+    type: string
+    enum: ["GO", "BLOCKED"]
+    description: "GO = ready for Atomizer, BLOCKED = needs user input"
+
+  alignment_check:
+    type: object
+    description: "Verification that phase aligns with project vision"
+    required:
+      - northstar_trace
+      - roadmap_fit
+    properties:
+      northstar_trace:
+        type: string
+        description: "How this phase connects to NORTHSTAR goals"
+        examples:
+          - "Matches Goal: Automated development workflow"
+      roadmap_fit:
+        type: string
+        description: "How this phase fits in the roadmap sequence"
+        examples:
+          - "Follows PHASE-010 (Polish), enables PHASE-012 (UI Library)"
+
+  prerequisites:
+    type: object
+    description: "Required conditions for phase execution"
+    required:
+      - met
+      - missing
+    properties:
+      met:
+        type: boolean
+        description: "Are all prerequisites satisfied?"
+      missing:
+        type: array
+        items:
+          type: string
+        description: "List of missing prerequisites (empty if met=true)"
+        examples:
+          - ["ADR-005 not yet created", "PHASE-009 incomplete"]
+
+  risks:
+    type: array
+    description: "Identified risks and mitigations"
+    items:
+      type: object
+      required:
+        - id
+        - description
+        - mitigation
+        - severity
+      properties:
+        id:
+          type: string
+          pattern: "^R\\d+$"
+          description: "Risk identifier"
+        description:
+          type: string
+          description: "What could go wrong"
+        mitigation:
+          type: string
+          description: "How to handle if it occurs"
+        severity:
+          type: string
+          enum: ["LOW", "MEDIUM", "HIGH"]
+          description: "Impact level"
+
+  decisions_made:
+    type: array
+    description: "Technical decisions made by Strategist"
+    items:
+      type: object
+      required:
+        - type
+        - decision
+        - rationale
+      properties:
+        type:
+          type: string
+          enum: ["Technical", "Override"]
+          description: "Decision category"
+        decision:
+          type: string
+          description: "What was decided"
+        rationale:
+          type: string
+          description: "Why this choice was made"
+        adr:
+          type: ["string", "null"]
+          pattern: "^ADR-\\d{3}$"
+          description: "ADR reference if significant decision"
+
+  user_questions:
+    type: array
+    items:
+      type: string
+    description: "Questions requiring user input (must be empty for GO status)"
+
+  definition_of_done:
+    type: array
+    minItems: 1
+    items:
+      type: string
+    description: "Specific, testable criteria for phase completion"
+    examples:
+      - ["Strategist prompt generates valid YAML", "Atomizer produces queue.json with dependencies"]
+
+  # Optional fields
+  context_notes:
+    type: string
+    description: "Additional context for Atomizer"
+
+  estimated_complexity:
+    type: string
+    enum: ["LOW", "MEDIUM", "HIGH"]
+    description: "Overall phase complexity estimate"
+
+  parallel_opportunities:
+    type: array
+    items:
+      type: string
+    description: "Tasks that can be executed in parallel"
+
+# Validation rules
+allOf:
+  - if:
+      properties:
+        status:
+          const: "GO"
+    then:
+      properties:
+        user_questions:
+          maxItems: 0
+        prerequisites:
+          properties:
+            met:
+              const: true
+
+  - if:
+      properties:
+        status:
+          const: "BLOCKED"
+    then:
+      properties:
+        user_questions:
+          minItems: 1
+
+# Example valid document
+examples:
+  - phase: "PHASE-011: Planning Loops"
+    status: "GO"
+    alignment_check:
+      northstar_trace: "Matches Goal: Automated development workflow"
+      roadmap_fit: "Follows PHASE-010 (Polish)"
+    prerequisites:
+      met: true
+      missing: []
+    risks:
+      - id: R1
+        description: "Prompt token limits on large phases"
+        mitigation: "Add chunking logic"
+        severity: MEDIUM
+    decisions_made:
+      - type: "Technical"
+        decision: "Use YAML for Brief format"
+        rationale: "Structured, parseable by Atomizer"
+        adr: null
+    user_questions: []
+    definition_of_done:
+      - "Strategist prompt functional"
+      - "Atomizer generates valid queue.json"
+      - "`/think-tank --plan` command works"
+      - "Tests passing"
