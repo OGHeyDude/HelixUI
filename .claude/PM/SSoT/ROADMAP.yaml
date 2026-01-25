@@ -16,6 +16,7 @@ northstar: .claude/PM/SSoT/NORTHSTAR.md
 # Currently active phases (can be multiple if no blocking dependencies)
 active_phases:
   - PHASE-002
+  - PHASE-003
 
 # Ordered phases - execution sequence determined by dependencies
 phases:
@@ -170,6 +171,14 @@ archived_phases: []
 
 # Changelog: Track scope changes for visibility
 changelog:
+  - date: '2026-01-24'
+    action: activated
+    phase_id: PHASE-003
+    description: 'Interaction Physics Engine activated for parallel development'
+  - date: '2026-01-24'
+    action: activated
+    phase_id: PHASE-002
+    description: 'Static Token Extraction activated for development'
   - date: '2026-01-24'
     action: phase_complete
     phase_id: PHASE-001
