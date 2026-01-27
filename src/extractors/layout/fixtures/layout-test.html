@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Test Fixture</title>
+  <style>
+    /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      color: #1a1a1a;
+      background: #f5f5f5;
+    }
+
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+
+    /* Mobile First - Base styles apply to all */
+
+    /* Small devices (landscape phones, 480px and up) */
+    @media (min-width: 480px) {
+      .grid-3col {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .flex-nav-list {
+        gap: 16px;
+      }
+    }
+
+    /* Medium devices (tablets, 768px and up) */
+    @media (min-width: 768px) {
+      .grid-3col {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .grid-12col {
+        grid-template-columns: repeat(6, 1fr);
+      }
+      .flex-wrap-container .flex-item {
+        flex-basis: calc(50% - 16px);
+      }
+    }
+
+    /* Large devices (desktops, 1024px and up) */
+    @media (min-width: 1024px) {
+      .grid-12col {
+        grid-template-columns: repeat(12, 1fr);
+      }
+      .flex-wrap-container .flex-item {
+        flex-basis: calc(33.333% - 16px);
+      }
+      .sticky-header {
+        padding: 16px 32px;
+      }
+    }
+
+    /* Extra large devices (large desktops, 1200px and up) */
+    @media (min-width: 1200px) {
+      .container {
+        max-width: 1200px;
+      }
+      .flex-wrap-container .flex-item {
+        flex-basis: calc(25% - 16px);
+      }
+    }
+
+    /* ==========================================================================
+       CONTAINERS
+       ========================================================================== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .nested-container-outer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+    }
+
+    .nested-container-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 16px;
+      background: #f9f9f9;
+      border: 1px solid #d0d0d0;
+    }
+
+    /* ==========================================================================
+       REGIONS
+       ========================================================================== */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #1a1a1a;
+      color: #fff;
+      padding: 12px 16px;
+    }
+
+    .main-content {
+      min-height: 60vh;
+      padding: 32px 0;
+    }
+
+    .site-footer {
+      background: #2a2a2a;
+      color: #ccc;
+      padding: 32px 16px;
+      margin-top: 48px;
+    }
+
+    /* ==========================================================================
+       CSS GRID - 3 Column Layout
+       ========================================================================== */
+    .grid-3col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin: 24px 0;
+    }
+
+    .grid-item {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      padding: 16px;
+      min-height: 120px;
+    }
+
+    /* ==========================================================================
+       CSS GRID - 12 Column Layout (Bootstrap-like)
+       ========================================================================== */
+    .grid-12col {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .col-span-3 {
+      grid-column: span 3;
+    }
+
+    .col-span-4 {
+      grid-column: span 4;
+    }
+
+    .col-span-6 {
+      grid-column: span 6;
+    }
+
+    .col-span-12 {
+      grid-column: span 12;
+    }
+
+    .grid-cell {
+      background: #e8f4fc;
+      border: 1px solid #b3d4fc;
+      border-radius: 4px;
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    /* ==========================================================================
+       FLEXBOX - Wrap Container
+       ========================================================================== */
+    .flex-wrap-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .flex-item {
+      flex: 1 1 100%;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      padding: 16px;
+      min-height: 100px;
+    }
+
+    /* ==========================================================================
+       FLEXBOX - Navigation Bar
+       ========================================================================== */
+    .flex-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .flex-nav-brand {
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .flex-nav-list {
+      display: flex;
+      list-style: none;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .flex-nav-link {
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      transition: background 200ms ease;
+    }
+
+    .flex-nav-link:hover,
+    .flex-nav-link:focus {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .flex-nav-link[aria-current="page"] {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* ==========================================================================
+       UTILITY & SECTION STYLES
+       ========================================================================== */
+    .section {
+      margin: 48px 0;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: #333;
+    }
+
+    .section-description {
+      color: #666;
+      margin-bottom: 24px;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- ========================================================================
+       HEADER - Sticky with Flex Navigation
+       ======================================================================== -->
+  <header class="sticky-header" role="banner">
+    <nav class="flex-nav" aria-label="Primary navigation">
+      <a href="/" class="flex-nav-brand">HelixUI</a>
+      <ul class="flex-nav-list">
+        <li><a href="/" class="flex-nav-link" aria-current="page">Home</a></li>
+        <li><a href="/features" class="flex-nav-link">Features</a></li>
+        <li><a href="/docs" class="flex-nav-link">Docs</a></li>
+        <li><a href="/contact" class="flex-nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========================================================================
+       MAIN CONTENT
+       ======================================================================== -->
+  <main class="main-content" role="main">
+    <div class="container">
+      <h1 class="visually-hidden">Layout Test Fixture</h1>
+
+      <!-- ====================================================================
+           SECTION: 3-Column Grid
+           ==================================================================== -->
+      <section class="section" aria-labelledby="section-grid-3col">
+        <h2 id="section-grid-3col" class="section-title">3-Column Grid Layout</h2>
+        <p class="section-description">
+          Responsive grid that collapses from 3 columns to 2 columns to 1 column.
+        </p>
+        <div class="grid-3col" data-testid="grid-3col">
+          <article class="grid-item">
+            <h3>Card One</h3>
+            <p>Grid item content for testing layout extraction.</p>
+          </article>
+          <article class="grid-item">
+            <h3>Card Two</h3>
+            <p>Grid item content for testing layout extraction.</p>
+          </article>
+          <article class="grid-item">
+            <h3>Card Three</h3>
+            <p>Grid item content for testing layout extraction.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION: 12-Column Grid (Bootstrap-like)
+           ==================================================================== -->
+      <section class="section" aria-labelledby="section-grid-12col">
+        <h2 id="section-grid-12col" class="section-title">12-Column Grid System</h2>
+        <p class="section-description">
+          Bootstrap-like 12-column grid with various span configurations.
+        </p>
+        <div class="grid-12col" data-testid="grid-12col">
+          <div class="grid-cell col-span-12">col-span-12 (full width)</div>
+          <div class="grid-cell col-span-6">col-span-6</div>
+          <div class="grid-cell col-span-6">col-span-6</div>
+          <div class="grid-cell col-span-4">col-span-4</div>
+          <div class="grid-cell col-span-4">col-span-4</div>
+          <div class="grid-cell col-span-4">col-span-4</div>
+          <div class="grid-cell col-span-3">col-span-3</div>
+          <div class="grid-cell col-span-3">col-span-3</div>
+          <div class="grid-cell col-span-3">col-span-3</div>
+          <div class="grid-cell col-span-3">col-span-3</div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION: Flexbox Wrap Container
+           ==================================================================== -->
+      <section class="section" aria-labelledby="section-flex-wrap">
+        <h2 id="section-flex-wrap" class="section-title">Flexbox Wrap Layout</h2>
+        <p class="section-description">
+          Flex container with wrapping items that adapt to viewport width.
+        </p>
+        <div class="flex-wrap-container" data-testid="flex-wrap">
+          <div class="flex-item">Flex Item 1</div>
+          <div class="flex-item">Flex Item 2</div>
+          <div class="flex-item">Flex Item 3</div>
+          <div class="flex-item">Flex Item 4</div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION: Nested Containers
+           ==================================================================== -->
+      <section class="section" aria-labelledby="section-nested">
+        <h2 id="section-nested" class="section-title">Nested Containers</h2>
+        <p class="section-description">
+          Demonstrates container nesting with progressive max-width constraints.
+        </p>
+        <div class="nested-container-outer" data-testid="nested-outer">
+          <p>Outer container (max-width: 960px)</p>
+          <div class="nested-container-inner" data-testid="nested-inner">
+            <p>Inner container (max-width: 640px, centered within outer)</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2025 HelixUI Layout Test Fixture. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

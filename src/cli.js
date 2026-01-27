@@ -23,6 +23,8 @@ export function cli(argv) {
     .option('-o, --output <path>', 'Output directory', './helix_output')
     .option('--verbose', 'Enable verbose output', false)
     .option('--skip-physics', 'Skip interaction physics capture', false)
+    .option('--skip-components', 'Skip component classification', false)
+    .option('--skip-layout', 'Skip layout extraction', false)
     .action(async (url, options) => {
       try {
         const result = await extract(url, options);
