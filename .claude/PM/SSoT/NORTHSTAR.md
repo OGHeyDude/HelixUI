@@ -94,5 +94,7 @@ Checked [x] = Complete
 
 - [x] Initial project roadmap → [ROADMAP](ROADMAP.yaml)
 - [x] PHASE-001: Foundation & CLI → [ROADMAP](ROADMAP.yaml#PHASE-001)
-- [ ] PHASE-002: Static Token Extraction → [ROADMAP](ROADMAP.yaml#PHASE-002)
-- [ ] PHASE-003: Interaction Physics Engine → [ROADMAP](ROADMAP.yaml#PHASE-003)
+- [x] PHASE-002: Static Token Extraction → [ROADMAP](ROADMAP.yaml#PHASE-002)
+- [x] PHASE-003: Interaction Physics Engine → [ROADMAP](ROADMAP.yaml#PHASE-003)
+- [x] PHASE-004: Component Classification → [ROADMAP](ROADMAP.yaml#PHASE-004)
+- [x] PHASE-005: Layout Architecture → [ROADMAP](ROADMAP.yaml#PHASE-005)
