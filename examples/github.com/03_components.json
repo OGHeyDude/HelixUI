@@ -1,0 +1,1813 @@
+{
+  "components": {
+    "buttons": [
+      {
+        "selector": "header.HeaderMktg.header-logged-out > div.d-flex.flex-column > div.d-flex.flex-justify-between:nth-of-type(1) > div.flex-1:nth-of-type(1) > button.js-details-target.js-nav-padding-recalculate",
+        "type": "button",
+        "score": 90,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": ""
+      },
+      {
+        "selector": "nav.MarketingNavigation-module__nav--jA9Zq > ul.MarketingNavigation-module__list--r_vr2 > li:nth-of-type(1) > div.NavDropdown-module__container--bmXM2.js-details-container > button.NavDropdown-module__button--Hq9UR.js-details-target",
+        "type": "button",
+        "score": 85,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": "Platform"
+      },
+      {
+        "selector": "div.HeaderMenu-wrapper.d-flex > div.d-flex.flex-column > qbsearch-input.search-input > div.search-input-container.search-with-dialog:nth-of-type(1) > button.header-search-button.placeholder",
+        "type": "button",
+        "score": 85,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": "Search or jump to..."
+      },
+      {
+        "selector": "div.d-flex.flex-column > div.HeaderMenu.js-header-menu:nth-of-type(2) > div.HeaderMenu-wrapper.d-flex > div.d-flex.flex-column > button.sr-only.js-header-menu-focus-trap",
+        "type": "button",
+        "score": 55,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": "Resetting focus"
+      },
+      {
+        "selector": "div.CtaForm > form > section.Primer_Brand__FormControl-module__FormControl___ZJtXy.CtaFormControl > div.CtaFormControl-container > button.Primer_Brand__Button-module__Button___lDruK.Primer_Brand__Button-module__Button--primary___xIC7G",
+        "type": "button",
+        "score": 85,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": "Sign up for GitHub"
+      },
+      {
+        "selector": "section:nth-of-type(1) > div.lp-Intro:nth-of-type(1) > div.lp-HeroCarousel:nth-of-type(6) > div.lp-HeroCarousel-playButton:nth-of-type(2) > button.PlayButton",
+        "type": "button",
+        "score": 60,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": ""
+      },
+      {
+        "selector": "div.HeroCarouselControls:nth-of-type(2) > div.Toggle-wrapper > div.Toggle-container\n.\n:nth-of-type(1) > div.Toggle > button.Toggle-button.Toggle-button--selected:nth-of-type(1)",
+        "type": "button",
+        "score": 95,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "tab",
+        "text": "Code"
+      },
+      {
+        "selector": "div.HeroCarouselControls:nth-of-type(2) > div.Toggle-wrapper > div.Toggle-container\n.\n:nth-of-type(1) > div.Toggle > button.Toggle-button:nth-of-type(2)",
+        "type": "button",
+        "score": 95,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "tab",
+        "text": "Plan"
+      },
+      {
+        "selector": "#_R_l1b_-button",
+        "type": "button",
+        "score": 78,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": "Code"
+      },
+      {
+        "selector": "section:nth-of-type(1) > div:nth-of-type(3) > div.Primer_Brand__LogoSuite-module__LogoSuite___W2Pai.Primer_Brand__LogoSuite-module__LogoSuite--center___byPyg > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___d5jZP.Primer_Brand__LogoSuite-module__LogoSuite__logobar___hRzWm > button.Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___nkRGi",
+        "type": "button",
+        "score": 60,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": ""
+      },
+      {
+        "selector": "div.lp-SectionBlock:nth-of-type(1) > div.lp-SectionBlock-content > div.lp-SectionHero:nth-of-type(2) > div.lp-SectionHero-playButton:nth-of-type(3) > button.PlayButton",
+        "type": "button",
+        "score": 60,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": ""
+      },
+      {
+        "selector": "#_R_14lb_-button",
+        "type": "button",
+        "score": 78,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "",
+        "text": "By industry"
+      },
+      {
+        "selector": "#locale-selector-text",
+        "type": "button",
+        "score": 113,
+        "confidence": "high",
+        "tagName": "BUTTON",
+        "role": "button",
+        "text": "English"
+      },
+      {
+        "selector": "header.HeaderMktg.header-logged-out > div.d-flex.flex-column > div.d-flex.flex-justify-between:nth-of-type(1) > div.d-flex.flex-1:nth-of-type(2) > a.HeaderMenu-link.HeaderMenu-button",
+        "type": "button",
+        "score": 85,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Sign in"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "GitHub CopilotWrite better code with AI"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "GitHub SparkBuild and deploy intelligent apps"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "GitHub ModelsManage and compare prompts"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "MCP RegistryNewIntegrate external tools"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "ActionsAutomate any workflow"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "CodespacesInstant dev environments"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "IssuesPlan and track work"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Code ReviewManage code changes"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "GitHub Advanced SecurityFind and fix vulnerabilities"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Code securitySecure your code as you build"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Secret protectionStop leaks before they start"
+      },
+      {
+        "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Why GitHub"
+      },
+      {
+        "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Documentation"
+      },
+      {
+        "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Blog"
+      },
+      {
+        "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Changelog"
+      },
+      {
+        "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Marketplace"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavDropdown-module__container--bmXM2.js-details-container > div.NavDropdown-module__dropdown--Ig57Y > div.NavDropdown-module__trailingLinkContainer--MNB5T > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "View all features"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Enterprises"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Small and medium teams"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Startups"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Nonprofits"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "App Modernization"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "DevSecOps"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "DevOps"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "CI/CD"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "View all use cases"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Healthcare"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Financial services"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Manufacturing"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Government"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "View all industries"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavDropdown-module__container--bmXM2.js-details-container > div.NavDropdown-module__dropdown--Ig57Y > div.NavDropdown-module__trailingLinkContainer--MNB5T > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "View all solutions"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "AI"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Software Development"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "DevOps"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Security"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "View all topics"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Customer stories"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Events & webinars"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Ebooks & reports"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Business insights"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "GitHub Skills"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Customer support"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Community forum"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Trust center"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Partners"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "GitHub SponsorsFund open source developers"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Security Lab"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Maintainer Community"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Accelerator"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Archive Program"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Topics"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Trending"
+      },
+      {
+        "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Collections"
+      },
+      {
+        "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Enterprise platformAI-powered developer platform"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Copilot for BusinessEnterprise-grade AI features"
+      },
+      {
+        "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Premium SupportEnterprise-grade 24/7 support"
+      },
+      {
+        "selector": "div > nav.MarketingNavigation-module__nav--jA9Zq > ul.MarketingNavigation-module__list--r_vr2 > li:nth-of-type(6) > a.NavLink-module__link--n48VB.MarketingNavigation-module__navLink--U9Uuk",
+        "type": "button",
+        "score": 50,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Pricing"
+      },
+      {
+        "selector": "div.HeaderMenu.js-header-menu:nth-of-type(2) > div.HeaderMenu-wrapper.d-flex > div.d-flex.flex-column > div.position-relative.HeaderMenu-link-wrap > a.HeaderMenu-link.HeaderMenu-link--sign-in",
+        "type": "button",
+        "score": 75,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Sign in"
+      },
+      {
+        "selector": "div.d-flex.flex-column > div.HeaderMenu.js-header-menu:nth-of-type(2) > div.HeaderMenu-wrapper.d-flex > div.d-flex.flex-column > a.HeaderMenu-link.HeaderMenu-link--sign-up",
+        "type": "button",
+        "score": 75,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Sign up"
+      },
+      {
+        "selector": "section:nth-of-type(1) > div.lp-Intro:nth-of-type(1) > div.lp-IntroHero:nth-of-type(4) > div.CtaForm > a.Primer_Brand__Button-module__Button___lDruK.Primer_Brand__Button-module__Button--secondary___akMC2",
+        "type": "button",
+        "score": 78,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Try GitHub Copilot free"
+      },
+      {
+        "selector": "footer.footer.pt-6 > div.container-xl.p-responsive:nth-of-type(1) > div.d-flex.flex-wrap > section.col-12.col-lg-4 > a.btn-mktg.mb-4:nth-of-type(2)",
+        "type": "button",
+        "score": 55,
+        "confidence": "high",
+        "tagName": "A",
+        "role": "",
+        "text": "Subscribe"
+      }
+    ],
+    "inputs": [
+      {
+        "selector": "#hero_user_email",
+        "type": "input",
+        "score": 75,
+        "confidence": "high",
+        "tagName": "INPUT",
+        "role": "",
+        "text": ""
+      },
+      {
+        "selector": "#bottom_cta_section_user_email",
+        "type": "input",
+        "score": 75,
+        "confidence": "high",
+        "tagName": "INPUT",
+        "role": "",
+        "text": ""
+      }
+    ],
+    "cards": [
+      {
+        "selector": "div.logged-out.env-production:nth-of-type(1) > footer.footer.pt-6 > div.color-bg-subtle:nth-of-type(2) > div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2)",
+        "type": "card",
+        "score": 20,
+        "confidence": "low",
+        "tagName": "NAV",
+        "role": "",
+        "text": "GitHub on LinkedIn\n      \n    \n    \n      \n        Instagram\n        GitHub on Instagram\n      \n    "
+      }
+    ],
+    "navigation": [],
+    "dialogs": [],
+    "tabs": [],
+    "links": {
+      "count": 14,
+      "samples": [
+        {
+          "selector": "body.logged-out.env-production > div.logged-out.env-production:nth-of-type(1) > div.position-relative.header-wrapper:nth-of-type(2) > a.px-2.py-4",
+          "text": "Skip to content",
+          "score": 35
+        },
+        {
+          "selector": "div.position-relative.header-wrapper:nth-of-type(2) > header.HeaderMktg.header-logged-out > div.d-flex.flex-column > div.d-flex.flex-justify-between:nth-of-type(1) > a.mr-lg-3.color-fg-inherit",
+          "text": "",
+          "score": 45
+        },
+        {
+          "selector": "div.Primer_Brand__Grid-module__Grid___q48mT.lp-SectionTemplate-grid > div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(1) > div.lp-SectionTemplate-content > div > a.Primer_Brand__Link-module__Link___lvKjM.Primer_Brand__Link-module__Link--accent___FWEDd",
+          "text": "Explore GitHub Copilot",
+          "score": 40
+        },
+        {
+          "selector": "div > div > div.lp-Home > div.BackToTop:nth-of-type(2) > a",
+          "text": "",
+          "score": 35
+        },
+        {
+          "selector": "footer.footer.pt-6 > div.container-xl.p-responsive:nth-of-type(1) > div.d-flex.flex-wrap > section.col-12.col-lg-4 > a.color-fg-default.d-inline-block:nth-of-type(1)",
+          "text": "",
+          "score": 35
+        },
+        {
+          "selector": "div.d-flex.flex-wrap > nav.col-6.col-sm-3:nth-of-type(1) > ul.list-style-none.color-fg-muted > li.lh-condensed.mb-3:nth-of-type(1) > a.Link--secondary",
+          "text": "Features",
+          "score": 43
+        },
+        {
+          "selector": "div.container-xl.p-responsive > nav:nth-of-type(1) > ul.list-style-none.d-flex > li:nth-of-type(3) > a.Link--secondary:nth-of-type(2)",
+          "text": "(Updated 02/2024)02/2024",
+          "score": 43
+        },
+        {
+          "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(1) > a.footer-social-icon.d-block",
+          "text": "GitHub on LinkedIn",
+          "score": 45
+        },
+        {
+          "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(2) > a.footer-social-icon.d-block",
+          "text": "Instagram\n        GitHub on Instagram",
+          "score": 45
+        },
+        {
+          "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(3) > a.footer-social-icon.d-block",
+          "text": "GitHub on YouTube",
+          "score": 45
+        }
+      ]
+    }
+  },
+  "icons": {
+    "svg": [
+      {
+        "selector": "svg.octicon.octicon-mark-github",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 32,
+          "height": 32
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-mark-github"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-chevron-right.NavDropdown-module__buttonIcon--SR0Ke",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 13,
+        "selectors": [
+          "svg.octicon.octicon-chevron-right.NavDropdown-module__buttonIcon--SR0Ke",
+          "svg.octicon.octicon-chevron-right.NavLink-module__arrowIcon--g6Lip",
+          "svg.octicon.octicon-chevron-right.NavDropdown-module__buttonIcon--SR0Ke",
+          "svg.octicon.octicon-chevron-right.NavLink-module__arrowIcon--g6Lip",
+          "svg.octicon.octicon-chevron-right.NavLink-module__arrowIcon--g6Lip",
+          "svg.octicon.octicon-chevron-right.NavLink-module__arrowIcon--g6Lip",
+          "svg.octicon.octicon-chevron-right.NavDropdown-module__buttonIcon--SR0Ke",
+          "svg.octicon.octicon-chevron-right.NavLink-module__arrowIcon--g6Lip",
+          "svg.octicon.octicon-chevron-right.NavDropdown-module__buttonIcon--SR0Ke",
+          "svg.octicon.octicon-chevron-right.NavDropdown-module__buttonIcon--SR0Ke",
+          "svg.octicon.octicon-chevron-right",
+          "svg.octicon.octicon-chevron-right",
+          "svg.octicon.octicon-chevron-right"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-copilot.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M23.922 16.992c-.861 1.495-5.859 5.023-11.922 5.023-6.063 0-11.061-3.528-11.922-5.023A.641.641 0 0 1 0 16.736v-2.869a.841.841 0 0 1 .053-.22c.372-.935 1.347-2.292 2.605-2.656.167-.429.414-1.055.644-1.517a10.195 10.195 0 0 1-.052-1.086c0-1.331.282-2.499 1.132-3.368.397-.406.89-.717 1.474-.952 1.399-1.136 3.392-2.093 6.122-2.093 2.731 0 4.767.957 6.166 2.093.584.235 1.077.546 1.474.952.85.869 1.132 2.037 1.132 3.368 0 .368-.014.733-.052 1.086.23.462.477 1.088.644 1.517 1.258.364 2.233 1.721 2.605 2.656a.832.832 0 0 1 .053.22v2.869a.641.641 0 0 1-.078.256ZM12.172 11h-.344a4.323 4.323 0 0 1-.355.508C10.703 12.455 9.555 13 7.965 13c-1.725 0-2.989-.359-3.782-1.259a2.005 2.005 0 0 1-.085-.104L4 11.741v6.585c1.435.779 4.514 2.179 8 2.179 3.486 0 6.565-1.4 8-2.179v-6.585l-.098-.104s-.033.045-.085.104c-.793.9-2.057 1.259-3.782 1.259-1.59 0-2.738-.545-3.508-1.492a4.323 4.323 0 0 1-.355-.508h-.016.016Zm.641-2.935c.136 1.057.403 1.913.878 2.497.442.544 1.134.938 2.344.938 1.573 0 2.292-.337 2.657-.751.384-.435.558-1.15.558-2.361 0-1.14-.243-1.847-.705-2.319-.477-.488-1.319-.862-2.824-1.025-1.487-.161-2.192.138-2.533.529-.269.307-.437.808-.438 1.578v.021c0 .265.021.562.063.893Zm-1.626 0c.042-.331.063-.628.063-.894v-.02c-.001-.77-.169-1.271-.438-1.578-.341-.391-1.046-.69-2.533-.529-1.505.163-2.347.537-2.824 1.025-.462.472-.705 1.179-.705 2.319 0 1.211.175 1.926.558 2.361.365.414 1.084.751 2.657.751 1.21 0 1.902-.394 2.344-.938.475-.584.742-1.44.878-2.497Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M14.5 14.25a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1Zm-5 0a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 2,
+        "selectors": [
+          "svg.octicon.octicon-copilot.NavLink-module__icon--h0sw7",
+          "svg.octicon.octicon-copilot.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-sparkle-fill.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M11.296 1.924c.24-.656 1.168-.656 1.408 0l.717 1.958a11.25 11.25 0 0 0 6.697 6.697l1.958.717c.657.24.657 1.168 0 1.408l-1.958.717a11.25 11.25 0 0 0-6.697 6.697l-.717 1.958c-.24.657-1.168.657-1.408 0l-.717-1.958a11.25 11.25 0 0 0-6.697-6.697l-1.958-.717c-.656-.24-.656-1.168 0-1.408l1.958-.717a11.25 11.25 0 0 0 6.697-6.697l.717-1.958Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-sparkle-fill.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-ai-model.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M19.375 8.5a3.25 3.25 0 1 1-3.163 4h-3a3.252 3.252 0 0 1-4.443 2.509L7.214 17.76a3.25 3.25 0 1 1-1.342-.674l1.672-2.957A3.238 3.238 0 0 1 6.75 12c0-.907.371-1.727.97-2.316L6.117 6.846A3.253 3.253 0 0 1 1.875 3.75a3.25 3.25 0 1 1 5.526 2.32l1.603 2.836A3.25 3.25 0 0 1 13.093 11h3.119a3.252 3.252 0 0 1 3.163-2.5ZM10 10.25a1.75 1.75 0 1 0-.001 3.499A1.75 1.75 0 0 0 10 10.25ZM5.125 2a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5Zm12.5 9.75a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0Zm-14.25 8.5a1.75 1.75 0 1 0 3.501-.001 1.75 1.75 0 0 0-3.501.001Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-ai-model.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-mcp.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M9.795 1.694a4.287 4.287 0 0 1 6.061 0 4.28 4.28 0 0 1 1.181 3.819 4.282 4.282 0 0 1 3.819 1.181 4.287 4.287 0 0 1 0 6.061l-6.793 6.793a.249.249 0 0 0 0 .353l2.617 2.618a.75.75 0 1 1-1.061 1.061l-2.617-2.618a1.75 1.75 0 0 1 0-2.475l6.793-6.793a2.785 2.785 0 1 0-3.939-3.939l-5.9 5.9a.734.734 0 0 1-.249.165.749.749 0 0 1-.812-1.225l5.9-5.901a2.785 2.785 0 1 0-3.939-3.939L2.931 10.68A.75.75 0 1 1 1.87 9.619l7.925-7.925Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M12.42 4.069a.752.752 0 0 1 1.061 0 .752.752 0 0 1 0 1.061L7.33 11.28a2.788 2.788 0 0 0 0 3.94 2.788 2.788 0 0 0 3.94 0l6.15-6.151a.752.752 0 0 1 1.061 0 .752.752 0 0 1 0 1.061l-6.151 6.15a4.285 4.285 0 1 1-6.06-6.06l6.15-6.151Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-mcp.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-workflow.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M1 3a2 2 0 0 1 2-2h6.5a2 2 0 0 1 2 2v6.5a2 2 0 0 1-2 2H7v4.063C7 16.355 7.644 17 8.438 17H12.5v-2.5a2 2 0 0 1 2-2H21a2 2 0 0 1 2 2V21a2 2 0 0 1-2 2h-6.5a2 2 0 0 1-2-2v-2.5H8.437A2.939 2.939 0 0 1 5.5 15.562V11.5H3a2 2 0 0 1-2-2Zm2-.5a.5.5 0 0 0-.5.5v6.5a.5.5 0 0 0 .5.5h6.5a.5.5 0 0 0 .5-.5V3a.5.5 0 0 0-.5-.5ZM14.5 14a.5.5 0 0 0-.5.5V21a.5.5 0 0 0 .5.5H21a.5.5 0 0 0 .5-.5v-6.5a.5.5 0 0 0-.5-.5Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-workflow.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-codespaces.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M3.5 3.75C3.5 2.784 4.284 2 5.25 2h13.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 18.75 13H5.25a1.75 1.75 0 0 1-1.75-1.75Zm-2 12c0-.966.784-1.75 1.75-1.75h17.5c.966 0 1.75.784 1.75 1.75v4a1.75 1.75 0 0 1-1.75 1.75H3.25a1.75 1.75 0 0 1-1.75-1.75ZM5.25 3.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h13.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Zm-2 12a.25.25 0 0 0-.25.25v4c0 .138.112.25.25.25h17.5a.25.25 0 0 0 .25-.25v-4a.25.25 0 0 0-.25-.25Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M10 17.75a.75.75 0 0 1 .75-.75h6.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1-.75-.75Zm-4 0a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 0 1.5h-.5a.75.75 0 0 1-.75-.75Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-codespaces.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-issue-opened.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M12 1c6.075 0 11 4.925 11 11s-4.925 11-11 11S1 18.075 1 12 5.925 1 12 1ZM2.5 12a9.5 9.5 0 0 0 9.5 9.5 9.5 9.5 0 0 0 9.5-9.5A9.5 9.5 0 0 0 12 2.5 9.5 9.5 0 0 0 2.5 12Zm9.5 2a2 2 0 1 1-.001-3.999A2 2 0 0 1 12 14Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-issue-opened.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-code.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M15.22 4.97a.75.75 0 0 1 1.06 0l6.5 6.5a.75.75 0 0 1 0 1.06l-6.5 6.5a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L21.19 12l-5.97-5.97a.75.75 0 0 1 0-1.06Zm-6.44 0a.75.75 0 0 1 0 1.06L2.81 12l5.97 5.97a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215l-6.5-6.5a.75.75 0 0 1 0-1.06l6.5-6.5a.75.75 0 0 1 1.06 0Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-code.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-shield-check.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M16.53 9.78a.75.75 0 0 0-1.06-1.06L11 13.19l-1.97-1.97a.75.75 0 0 0-1.06 1.06l2.5 2.5a.75.75 0 0 0 1.06 0l5-5Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "m12.54.637 8.25 2.675A1.75 1.75 0 0 1 22 4.976V10c0 6.19-3.771 10.704-9.401 12.83a1.704 1.704 0 0 1-1.198 0C5.77 20.705 2 16.19 2 10V4.976c0-.758.489-1.43 1.21-1.664L11.46.637a1.748 1.748 0 0 1 1.08 0Zm-.617 1.426-8.25 2.676a.249.249 0 0 0-.173.237V10c0 5.46 3.28 9.483 8.43 11.426a.199.199 0 0 0 .14 0C17.22 19.483 20.5 15.461 20.5 10V4.976a.25.25 0 0 0-.173-.237l-8.25-2.676a.253.253 0 0 0-.154 0Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 2,
+        "selectors": [
+          "svg.octicon.octicon-shield-check.NavLink-module__icon--h0sw7",
+          "svg.octicon.octicon-shield-check.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-code-square.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M10.3 8.24a.75.75 0 0 1-.04 1.06L7.352 12l2.908 2.7a.75.75 0 1 1-1.02 1.1l-3.5-3.25a.75.75 0 0 1 0-1.1l3.5-3.25a.75.75 0 0 1 1.06.04Zm3.44 1.06a.75.75 0 1 1 1.02-1.1l3.5 3.25a.75.75 0 0 1 0 1.1l-3.5 3.25a.75.75 0 1 1-1.02-1.1l2.908-2.7-2.908-2.7Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M2 3.75C2 2.784 2.784 2 3.75 2h16.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 20.25 22H3.75A1.75 1.75 0 0 1 2 20.25Zm1.75-.25a.25.25 0 0 0-.25.25v16.5c0 .138.112.25.25.25h16.5a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-code-square.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-lock.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M6 9V7.25C6 3.845 8.503 1 12 1s6 2.845 6 6.25V9h.5a2.5 2.5 0 0 1 2.5 2.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19.5v-8A2.5 2.5 0 0 1 5.5 9Zm-1.5 2.5v8a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-13a1 1 0 0 0-1 1Zm3-4.25V9h9V7.25c0-2.67-1.922-4.75-4.5-4.75-2.578 0-4.5 2.08-4.5 4.75Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-lock.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2Zm6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 9,
+        "selectors": [
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9",
+          "svg.octicon.octicon-link-external.NavLink-module__externalIcon--JurQ9"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-sponsor-tiers.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M16.004 1.25C18.311 1.25 20 3.128 20 5.75c0 2.292-1.23 4.464-3.295 6.485-.481.47-.98.909-1.482 1.31l.265 1.32 1.375 7.5a.75.75 0 0 1-.982.844l-3.512-1.207a.75.75 0 0 0-.488 0L8.37 23.209a.75.75 0 0 1-.982-.844l1.378-7.512.261-1.309c-.5-.4-1-.838-1.481-1.31C5.479 10.215 4.25 8.043 4.25 5.75c0-2.622 1.689-4.5 3.996-4.5 1.55 0 2.947.752 3.832 1.967l.047.067.047-.067a4.726 4.726 0 0 1 3.612-1.962l.22-.005ZM13.89 14.531c-.418.285-.828.542-1.218.77l-.18.103a.75.75 0 0 1-.734 0l-.071-.04-.46-.272c-.282-.173-.573-.36-.868-.562l-.121.605-1.145 6.239 2.3-.79a2.248 2.248 0 0 1 1.284-.054l.18.053 2.299.79-1.141-6.226-.125-.616ZM16.004 2.75c-1.464 0-2.731.983-3.159 2.459-.209.721-1.231.721-1.44 0-.428-1.476-1.695-2.459-3.16-2.459-1.44 0-2.495 1.173-2.495 3 0 1.811 1.039 3.647 2.844 5.412a19.624 19.624 0 0 0 3.734 2.84l-.019-.011-.184-.111.147-.088a19.81 19.81 0 0 0 3.015-2.278l.37-.352C17.46 9.397 18.5 7.561 18.5 5.75c0-1.827-1.055-3-2.496-3Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-sponsor-tiers.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-stack.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M11.063 1.456a1.749 1.749 0 0 1 1.874 0l8.383 5.316a1.751 1.751 0 0 1 0 2.956l-8.383 5.316a1.749 1.749 0 0 1-1.874 0L2.68 9.728a1.751 1.751 0 0 1 0-2.956Zm1.071 1.267a.25.25 0 0 0-.268 0L3.483 8.039a.25.25 0 0 0 0 .422l8.383 5.316a.25.25 0 0 0 .268 0l8.383-5.316a.25.25 0 0 0 0-.422Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M1.867 12.324a.75.75 0 0 1 1.035-.232l8.964 5.685a.25.25 0 0 0 .268 0l8.964-5.685a.75.75 0 0 1 .804 1.267l-8.965 5.685a1.749 1.749 0 0 1-1.874 0l-8.965-5.685a.75.75 0 0 1-.231-1.035Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M1.867 16.324a.75.75 0 0 1 1.035-.232l8.964 5.685a.25.25 0 0 0 .268 0l8.964-5.685a.75.75 0 0 1 .804 1.267l-8.965 5.685a1.749 1.749 0 0 1-1.874 0l-8.965-5.685a.75.75 0 0 1-.231-1.035Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 3,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-stack.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-comment-discussion.NavLink-module__icon--h0sw7",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 24,
+          "height": 24
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M1.75 1h12.5c.966 0 1.75.784 1.75 1.75v9.5A1.75 1.75 0 0 1 14.25 14H8.061l-2.574 2.573A1.458 1.458 0 0 1 3 15.543V14H1.75A1.75 1.75 0 0 1 0 12.25v-9.5C0 1.784.784 1 1.75 1ZM1.5 2.75v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M22.5 8.75a.25.25 0 0 0-.25-.25h-3.5a.75.75 0 0 1 0-1.5h3.5c.966 0 1.75.784 1.75 1.75v9.5A1.75 1.75 0 0 1 22.25 20H21v1.543a1.457 1.457 0 0 1-2.487 1.03L15.939 20H10.75A1.75 1.75 0 0 1 9 18.25v-1.465a.75.75 0 0 1 1.5 0v1.465c0 .138.112.25.25.25h5.5a.75.75 0 0 1 .53.22l2.72 2.72v-2.19a.75.75 0 0 1 .75-.75h2a.25.25 0 0 0 .25-.25v-9.5Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-comment-discussion.NavLink-module__icon--h0sw7"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-search",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-search"
+        ]
+      },
+      {
+        "selector": "svg.mr-1",
+        "viewBox": "",
+        "dimensions": {
+          "width": 22,
+          "height": 20
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M3.5.5h12c1.7 0 3 1.3 3 3v13c0 1.7-1.3 3-3 3h-12c-1.7 0-3-1.3-3-3v-13c0-1.7 1.3-3 3-3z",
+            "fill": "none",
+            "stroke": "#979A9C"
+          },
+          {
+            "d": "M11.8 6L8 15.1h-.9L10.8 6h1z",
+            "fill": "#979A9C",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 1,
+        "selectors": [
+          "svg.mr-1"
+        ]
+      },
+      {
+        "selector": "svg.",
+        "viewBox": "0 0 20 20",
+        "dimensions": {
+          "width": 20,
+          "height": 20
+        },
+        "fill": "none",
+        "paths": [
+          {
+            "d": "M4.66148 2.3125C3.83593 2.3125 3.16669 2.98174 3.16669 3.80729V16.1927C3.16669 17.0183 3.83593 17.6875 4.66148 17.6875H7.65106C8.47662 17.6875 9.14586 17.0183 9.14586 16.1927V3.80729C9.14586 2.98174 8.47662 2.3125 7.65106 2.3125H4.66148ZM4.44794 3.80729C4.44794 3.68936 4.54355 3.59375 4.66148 3.59375H7.65106C7.769 3.59375 7.86461 3.68936 7.86461 3.80729V16.1927C7.86461 16.3106 7.769 16.4062 7.65106 16.4062H4.66148C4.54355 16.4062 4.44794 16.3106 4.44794 16.1927V3.80729ZM12.349 2.3125C11.5235 2.3125 10.8542 2.98174 10.8542 3.80729V16.1927C10.8542 17.0183 11.5235 17.6875 12.349 17.6875H15.3386C16.1642 17.6875 16.8334 17.0183 16.8334 16.1927V3.80729C16.8334 2.98174 16.1642 2.3125 15.3386 2.3125H12.349ZM12.1355 3.80729C12.1355 3.68936 12.2311 3.59375 12.349 3.59375H15.3386C15.4565 3.59375 15.5521 3.68936 15.5521 3.80729V16.1927C15.5521 16.3106 15.4565 16.4062 15.3386 16.4062H12.349C12.2311 16.4062 12.1355 16.3106 12.1355 16.1927V3.80729Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 2,
+        "selectors": [
+          "svg.",
+          "svg."
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-chevron-down.Primer_Brand__Button-module__Button__icon-visual___zR2Hi",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M12.78 5.22a.749.749 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.06 0L3.22 6.28a.749.749 0 1 1 1.06-1.06L8 8.939l3.72-3.719a.749.749 0 0 1 1.06 0Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 3,
+        "selectors": [
+          "svg.octicon.octicon-chevron-down.Primer_Brand__Button-module__Button__icon-visual___zR2Hi",
+          "svg.octicon.octicon-chevron-down.Primer_Brand__Button-module__Button__icon-visual___zR2Hi",
+          "svg.octicon.octicon-chevron-down.ml-1.color-fg-muted.locale-icon"
+        ]
+      },
+      {
+        "selector": "svg.",
+        "viewBox": "0 0 53 55",
+        "dimensions": {
+          "width": 53,
+          "height": 55
+        },
+        "fill": "none",
+        "paths": [
+          {
+            "d": "M8.55934 48.1536H21.9656V54.2663H0.517113V27.7007H15.7217L19.2797 33.8134H8.56706V38.1973H18.261V43.7698H8.56706L8.55934 48.1536ZM36.2364 27.7007L31.6827 36.3681L27.1445 27.7007H18.2532L27.6153 43.7698V54.2663H35.6421V43.7698L45.0041 27.7007H36.2364Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M53 10.6515V0.764679L0 19.9287L53 10.6515Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "rect",
+            "x": null,
+            "y": null,
+            "width": "53",
+            "height": "53.5017",
+            "rx": null
+          }
+        ],
+        "complexity": 3,
+        "usageCount": 2,
+        "selectors": [
+          "svg.",
+          "svg."
+        ]
+      },
+      {
+        "selector": "svg.",
+        "viewBox": "0 0 107 40",
+        "dimensions": {
+          "width": 107,
+          "height": 40
+        },
+        "fill": "none",
+        "paths": [
+          {
+            "d": "M0 19.9976C0 8.87299 23.7329 0 53.3333 0C82.743 0 106.667 8.9684 106.667 19.9976C106.667 31.0268 82.743 40 53.3333 40C23.9284 40 0 31.0555 0 19.9976ZM74.5899 24.4578C74.4754 24.4148 74.3561 24.329 74.3418 24.2336C74.3244 24.173 74.3313 24.108 74.3609 24.0523C74.7902 23.1793 75.0955 22.0678 74.1319 21.6051C73.2064 21.1614 71.7896 21.9819 70.5064 23.5562C69.4569 24.849 68.8844 26.1608 68.8654 27.4441C68.8606 27.8973 69.0323 28.4602 69.433 28.6701C70.3394 29.1423 71.4318 28.4363 72.2237 27.7828C72.7437 27.3534 73.1778 26.9098 73.5595 26.3373C73.6179 26.25 73.6741 26.1667 73.7285 26.0863C74.0598 25.5957 74.3221 25.2074 74.6089 24.6009C74.6567 24.5007 74.6376 24.4721 74.5899 24.4578ZM84.5076 14.0487C84.665 14.0487 84.7318 14.1393 84.665 14.2634V14.2586C84.5522 14.4515 83.8796 15.491 82.9535 16.9223L82.9534 16.9225L82.9528 16.9234C80.5117 20.6963 76.3104 27.1898 75.9542 28.0785C75.7968 28.4745 75.7777 28.7703 75.9399 28.9849C76.3502 29.5335 77.2565 29.2139 77.829 28.818C79.0432 27.9776 79.991 27.014 80.9119 26.0778L80.912 26.0777L80.9121 26.0776L80.9122 26.0775C81.272 25.7117 81.6277 25.3501 81.9936 25.0016C82.0651 24.9491 82.1939 24.9253 82.2798 25.0016C82.3534 25.0716 82.4406 25.1487 82.5309 25.2285L82.531 25.2286L82.5311 25.2287L82.5312 25.2288L82.5313 25.2289C82.6747 25.3557 82.8259 25.4893 82.9429 25.6122C83.0383 25.7124 83.0001 25.8078 82.9524 25.8651C81.6835 27.4154 80.281 28.88 78.9357 29.9152C76.8463 31.5323 74.7616 31.9474 73.7312 30.9122C73.3496 30.521 73.1397 29.9724 73.111 29.5049C73.0967 29.2521 72.9679 29.2378 72.8487 29.357C71.6131 30.5782 69.4712 31.9235 67.5249 30.9694C65.8934 30.1584 65.5165 28.2169 65.8218 26.5806C65.8314 26.5472 65.7932 26.3135 65.5928 26.4518C65.2589 26.6951 64.8105 26.9623 64.2571 27.1674C63.7488 27.4012 63.1947 27.5185 62.6352 27.5109C62.2319 27.515 61.8346 27.4131 61.483 27.2156C61.1314 27.018 60.8378 26.7316 60.6316 26.385C60.3454 25.9605 60.2357 25.3165 60.2023 24.849C60.2023 24.7965 60.1355 24.7011 60.0592 24.8251C58.991 26.4522 57.9813 28.0394 56.9436 29.6704C56.6882 30.0717 56.4312 30.4757 56.1713 30.8836C56.1045 30.979 56.0425 31.041 55.9041 31.0505H53.2995C53.1373 31.0505 53.0609 30.9265 53.1468 30.7738C53.323 30.4358 53.7919 29.7021 54.3998 28.7509L54.4 28.7506L54.4 28.7506L54.4001 28.7506C55.4051 27.1779 56.79 25.011 57.86 23.0553C58.3323 22.1918 58.2369 21.7482 57.9411 21.5574C57.5738 21.3188 56.8439 21.6766 56.2237 22.1489C54.7999 23.2258 53.5671 24.8143 52.7877 25.8186L52.7876 25.8186L52.787 25.8195C52.6448 26.0026 52.5178 26.1663 52.4074 26.3039C52.2686 26.4739 52.1323 26.6714 51.9733 26.902L51.9733 26.902L51.9733 26.9021C51.6458 27.3767 51.2218 27.9914 50.4801 28.7941C48.7437 30.6832 46.4396 31.7661 44.2213 31.0171C43.6369 30.8183 43.1103 30.479 42.6877 30.029C42.2652 29.579 41.9596 29.0321 41.798 28.4363C41.7312 28.2073 41.5976 28.1406 41.4736 28.2932C41.1158 28.7416 40.3812 29.3999 39.7705 29.815C39.7038 29.8627 39.5368 29.9629 39.3937 29.8913C39.1272 29.6301 38.9006 29.3311 38.721 29.004C38.694 28.9452 38.6864 28.8793 38.6992 28.8158C38.7121 28.7524 38.7448 28.6946 38.7926 28.651C39.6704 27.8829 40.1474 27.4441 40.529 26.967C40.8518 26.5409 41.1076 26.0679 41.2875 25.5645C41.8171 24.2193 43.0335 21.71 45.4521 20.4124C46.3776 19.9211 47.3126 19.5633 48.3525 19.4441C48.7962 19.3963 49.1635 19.4488 49.2971 19.8018L49.5499 20.4983C49.5976 20.6414 49.5595 20.7512 49.3925 20.8132C47.9661 21.357 46.535 22.1966 45.5428 23.5228C44.4217 25.0302 44.1212 26.8382 44.8701 27.8782C45.4187 28.6367 46.306 28.7702 47.1552 28.4983C48.4479 28.0928 49.5451 26.8859 50.1128 25.5502C50.7282 24.0905 50.8284 22.3636 50.3752 20.8466C50.2989 20.5842 50.3657 20.3838 50.5374 20.2407C50.8314 19.9998 51.2197 19.8079 51.4122 19.7127C51.4447 19.6966 51.4715 19.6833 51.4915 19.673C51.627 19.6 51.7847 19.5796 51.9344 19.6157C52.084 19.6518 52.2151 19.7419 52.3024 19.8686C52.7969 20.6838 53.0561 21.62 53.0514 22.5735C53.0848 22.7881 53.1754 22.7929 53.2756 22.6784C53.4936 22.4469 53.7077 22.2113 53.9209 21.9767C54.5337 21.3024 55.1386 20.6368 55.8039 20.1024C56.6245 19.4488 57.6787 18.9145 58.6614 18.9384C59.9304 18.967 60.5648 19.8305 60.5219 21.3665C60.5171 21.5574 60.6555 21.5478 60.7509 21.4142C61.0449 20.9707 61.4053 20.5749 61.8194 20.2407C62.6972 19.5156 63.5988 19.1912 64.5338 19.258C64.8152 19.2775 65.0895 19.3547 65.3397 19.485C65.5899 19.6152 65.8105 19.7957 65.9878 20.0151C66.1651 20.2344 66.2952 20.488 66.3701 20.7599C66.4449 21.0319 66.4629 21.3163 66.4229 21.5955C66.3764 21.9749 66.2384 22.3373 66.0206 22.6515C65.8029 22.9656 65.512 23.2221 65.173 23.3987C64.5672 23.6993 63.866 23.6468 63.3746 23.2079C63.1832 23.0284 63.0427 22.8015 62.9673 22.5501C62.8919 22.2988 62.8843 22.032 62.9453 21.7768C62.9691 21.6671 62.826 21.5621 62.7067 21.6862C61.5762 22.8597 61.4951 24.3815 62.2297 25.0636C63.0454 25.8174 64.2619 25.3117 65.154 24.7345C66.1026 24.1132 66.9254 23.3661 67.7349 22.631C68.3177 22.1019 68.8936 21.5789 69.5046 21.1137C70.4778 20.3791 71.5797 19.7255 72.82 19.5538C73.5019 19.4518 74.1986 19.5342 74.8379 19.7923C75.7252 20.1501 76.2881 20.899 76.3597 21.5478C76.374 21.7386 76.5219 21.7625 76.6364 21.5955C76.881 21.2128 77.4987 20.2771 78.2127 19.1956L78.2129 19.1952C79.546 17.1759 81.2144 14.6486 81.4163 14.2634C81.507 14.0773 81.6119 14.0487 81.8123 14.0487H84.5076ZM47.9137 15.6992C47.9471 15.8757 48.0186 15.9091 48.0997 15.8901C48.5447 15.7689 48.931 15.4911 49.1874 15.1077C49.4259 14.7642 49.5356 14.2681 49.3019 14.0678C49.092 13.8912 48.7533 13.939 48.5004 14.1632C48.2856 14.3526 48.12 14.5914 48.0178 14.8589C47.9156 15.1265 47.8799 15.4148 47.9137 15.6992ZM28.0067 31.0075C25.0967 31.0266 22.5302 29.2282 22.2345 26.1083C22.0642 24.4859 22.5312 22.8609 23.5368 21.5764C24.405 20.4458 25.8743 19.5108 27.1146 19.2818C27.5153 19.2055 28.0592 19.2532 28.2834 19.5203C28.6364 19.9306 28.5362 20.379 28.1832 20.5603C27.2339 21.0421 26.0938 21.8722 25.5308 23.0028C25.2709 23.4832 25.1472 24.0257 25.1733 24.5714C25.1993 25.1171 25.3741 25.6452 25.6787 26.0988C26.8475 27.8638 30.1104 27.9115 33.1397 25.097C33.8934 24.4053 34.5613 23.7422 35.2434 22.9598C36.5791 21.4333 37.0228 20.8751 38.7974 18.4136C38.8165 18.385 38.826 18.3468 38.8165 18.3325C38.8022 18.2991 38.7783 18.2943 38.7258 18.2848C37.5428 18.323 36.5076 18.676 35.5058 19.4249C35.2196 19.6348 34.7998 19.6062 34.6185 19.3295C34.4181 19.0147 34.5613 18.6044 34.8952 18.3754C36.3559 17.3555 37.942 17.0951 39.5682 16.8282C39.737 16.8005 39.9063 16.7727 40.0759 16.744C40.0759 16.744 40.1999 16.744 40.3048 16.6152C40.6119 16.219 40.8877 15.8401 41.1616 15.4637C41.5473 14.9338 41.9292 14.409 42.3895 13.8483C43.1862 12.8751 44.2118 11.9783 44.9942 11.3057C45.9299 10.5042 46.5777 10.1572 47.189 9.82981C47.2945 9.77333 47.3988 9.71743 47.5034 9.65988C47.6942 9.56448 47.4796 9.44521 47.4223 9.44521C47.1298 9.39021 46.8365 9.33403 46.5424 9.27771L46.5419 9.27761C42.8322 8.56708 39.0125 7.83548 35.3484 9.19238C32.6101 10.2133 31.408 12.3886 31.9852 13.8388C32.3955 14.8692 33.7503 15.0314 35.0192 14.4112C36.0687 13.9008 37.0466 13.066 37.7384 11.9974C38.12 11.4011 38.9357 11.8304 38.4968 12.8656C37.3376 15.5847 35.1289 17.741 32.4384 17.8316C30.1438 17.9079 28.665 16.2192 28.6698 14.1393C28.6793 10.0367 33.2494 7.33669 38.0437 6.9312C42.0887 6.59746 45.9842 7.25138 49.9247 7.91286C51.6166 8.19687 53.3168 8.48227 55.0407 8.69149C59.439 9.221 63.6561 9.23532 68.0782 8.21445C68.603 8.10472 68.9655 8.43865 68.9369 8.9634C68.8892 9.72667 68.2977 10.4613 66.8427 11.2532C65.1874 12.1644 63.4557 12.441 61.6429 12.4554C58.641 12.4816 55.7787 11.6838 52.9122 10.8848C51.606 10.5208 50.299 10.1565 48.9775 9.86978C48.9784 9.9044 48.9809 9.94017 48.9835 9.97624L48.9835 9.97637C48.9947 10.1341 49.0063 10.2975 48.8821 10.3945C46.5446 12.1119 44.4313 13.8626 43.0144 16.3194C42.9667 16.3766 42.9954 16.4339 43.0765 16.4243C43.4159 16.4072 43.7455 16.3923 44.069 16.3777H44.069C44.9187 16.3392 45.7263 16.3026 46.5589 16.2335C46.7545 16.2192 46.764 16.1715 46.7497 16.0236C46.6877 15.57 46.736 15.1081 46.8904 14.6771C47.0449 14.2462 47.301 13.8588 47.637 13.5478C48.4002 12.8656 49.3543 12.7845 49.9888 13.2806C50.7044 13.8388 50.6424 14.8501 50.2512 15.6038C50.0749 15.9357 49.8337 16.2287 49.542 16.4655C49.2502 16.7024 48.9139 16.8781 48.5529 16.9825C48.5529 16.9825 48.4193 17.0111 48.4384 17.1304C48.4527 17.2443 48.7679 17.462 49.0349 17.6463C49.215 17.7707 49.3732 17.8799 49.402 17.9318C49.4736 18.0558 49.4354 18.2419 49.3066 18.385C49.2556 18.4471 49.1916 18.4972 49.119 18.5319C49.0465 18.5665 48.9672 18.5847 48.8868 18.5853C48.7435 18.5853 48.6539 18.536 48.4748 18.4375L48.4575 18.4279C48.0027 18.1849 47.598 17.8579 47.2649 17.4643C47.1504 17.326 47.0932 17.3212 46.8212 17.3403C45.5809 17.4118 43.6441 17.5979 42.337 17.7601C42.0174 17.7982 41.9697 17.8602 41.9077 17.97L41.7687 18.1992C39.7193 21.5782 37.5314 25.1855 35.1337 27.6205C32.51 30.2872 30.3251 30.9884 28.0067 31.0075ZM4.02592 20.0068C4.02592 10.7951 26.0987 3.27215 53.333 3.27215C80.5626 3.27215 102.64 10.7999 102.64 20.0068C102.64 29.2137 80.5674 36.7414 53.333 36.7414C26.0987 36.7414 4.02592 29.2137 4.02592 20.0068ZM2.22747 20.0068C2.22747 30.0867 25.1064 38.2584 53.333 38.2584C81.5548 38.2584 104.434 30.0867 104.434 20.0068C104.434 9.92212 81.5548 1.75516 53.333 1.75516C25.1064 1.75516 2.22747 9.92212 2.22747 20.0068Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "rect",
+            "x": null,
+            "y": null,
+            "width": "106.667",
+            "height": "40",
+            "rx": null
+          }
+        ],
+        "complexity": 2,
+        "usageCount": 2,
+        "selectors": [
+          "svg.",
+          "svg."
+        ]
+      },
+      {
+        "selector": "svg.",
+        "viewBox": "0 0 95 38",
+        "dimensions": {
+          "width": 95,
+          "height": 38
+        },
+        "fill": "none",
+        "paths": [
+          {
+            "d": "M37.3205 19.8971C37.4127 25.3532 40.7883 29.7165 44.8607 29.6434C48.9324 29.5703 52.1581 25.0882 52.0659 19.6321C51.973 14.1753 48.5974 9.81201 44.5249 9.88587C40.4533 9.95897 37.2276 14.4411 37.3205 19.8971ZM67.036 13.3004C67.1296 13.5083 66.9073 12.9897 66.9073 12.9897L67.036 13.3004ZM70.1445 34.6445L70.1703 34.5961C70.9675 33.0168 72.1273 30.5389 73.1576 28.1684L67.036 13.3004C66.9949 13.2098 66.8944 12.9813 66.6895 12.513C66.2197 11.4363 65.7826 10.4418 64.4607 9.9407C63.7525 9.70083 62.9986 9.57518 62.1221 9.57518C60.108 9.57518 57.5319 10.4722 57.5319 13.4542C57.4978 15.4194 58.6401 15.9763 61.5667 17.4032C61.9775 17.6035 62.4236 17.821 62.9064 18.062C66.1298 19.4707 69.1034 21.0249 69.1209 24.6244C69.1209 30.6257 63.243 31.6644 60.3821 31.6743C58.1114 31.6743 56.0081 31.1725 54.655 30.2952V26.4025C56.8732 28.4281 58.8706 29.4751 61.4246 29.4751C64.0388 29.4949 66.3628 28.2088 66.3628 25.7332C66.3628 23.6673 64.5421 22.4588 61.289 21.0752L60.9779 20.9399C58.378 19.8098 56.4403 18.9676 55.4088 17.2967C55.5398 18.0513 55.6084 18.8311 55.6084 19.6291C55.6084 26.3294 50.7775 31.7619 44.8181 31.7619C38.8587 31.7619 34.0278 26.3294 34.0278 19.6291C34.0278 15.5894 35.7838 12.0112 38.4833 9.80592H31.1814V27.1884L31.1822 27.2577V30.8298H27.939V27.3742C27.9413 27.3133 27.942 27.2516 27.942 27.1884V9.80592H25.0826V7.61817H27.9839C28.3586 3.20459 31.0763 0.708435 34.8388 0.708435C37.2786 0.708435 38.6181 0.964299 39.3917 1.32448V4.31636C39.3796 4.53948 39.3796 4.67578 39.3796 4.67578C39.3461 4.67198 39.2661 4.67045 39.2661 4.67045C38.0919 3.58076 36.9337 2.76978 34.2281 2.77282C32.0731 2.77282 30.6476 4.53415 31.1456 7.61817H43.2837C43.7855 7.53821 44.2972 7.49633 44.8181 7.49633C49.141 7.49633 52.8708 10.3549 54.5926 14.4837C54.5766 14.2545 54.569 14.0154 54.569 13.7656C54.569 9.45792 58.7137 7.62578 63.0192 7.63492C63.1836 7.63416 63.3451 7.63491 63.5035 7.63872C65.0188 7.61435 67.1777 8.11161 68.4958 8.46037L69.6941 11.4215C69.7372 11.5415 69.787 11.6667 69.8428 11.7987L71.0513 14.7754L74.7034 23.7365L75.1321 25.1758L75.6096 23.7365L80.228 12.2343C81.0801 9.06727 84.4527 7.69659 88.1779 7.70421C90.0298 7.69583 91.3975 7.92048 93.0377 8.50073V11.9792C91.0183 10.5027 89.5722 9.64448 87.2808 9.64448C85.2667 9.64448 82.846 10.5415 82.846 13.5235C82.811 15.5428 83.8925 16.0752 86.9758 17.593L86.976 17.5931C87.3145 17.7598 87.6772 17.9383 88.0652 18.132C91.2886 19.54 94.2622 21.0942 94.2797 24.6937C94.2797 30.695 88.4025 31.7344 85.5416 31.7436C82.9876 31.7436 80.6468 31.1093 79.3446 30.0196V26.0576L79.5541 26.2319C81.8774 28.4144 83.9303 29.5452 86.5834 29.5452C89.1983 29.565 91.5216 28.2781 91.5216 25.8025C91.5216 23.7366 89.7009 22.5281 86.4478 21.1445C83.3386 19.7905 81.2986 18.8935 80.4648 16.6509C79.1969 19.7616 73.2992 34.2108 71.911 37.2994H68.731L69.4864 35.8807C69.6498 35.6001 69.876 35.1746 70.1445 34.6445ZM70.1445 34.6445L70.1482 34.6372L69.4819 35.8884L69.4864 35.8807L70.1445 34.6445ZM71.0513 14.7754L69.6928 11.418L69.6941 11.4215L71.0513 14.7754ZM0.82777 4.45118L0.827026 4.40625V0.809755H4.41592V27.1884L4.41741 27.2706V30.8298H0.827026V27.2333L0.82777 27.1884V4.45118ZM11.1531 10.4677L11.1135 7.84205H7.96024L7.95945 10.8651V30.8328H11.2004V27.2889L11.1988 27.1922V14.0246C11.2948 11.9617 14.1838 9.92395 16.4348 9.92395C19.1426 9.92395 21.3548 11.7576 21.3548 14.2934L21.3556 26.5403V30.8298H24.5949V27.26V27.1884L24.5911 12.8024C24.4928 10.7684 22.0462 7.53745 18.2662 7.53745C14.3171 7.53745 12.6556 8.95001 11.3374 10.3717C11.2841 10.441 11.2277 10.5339 11.1859 10.6436L11.1509 10.6443L11.1531 10.4677Z",
+            "fill": "black",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "rect",
+            "x": null,
+            "y": null,
+            "width": "95",
+            "height": "38",
+            "rx": null
+          }
+        ],
+        "complexity": 2,
+        "usageCount": 2,
+        "selectors": [
+          "svg.",
+          "svg."
+        ]
+      },
+      {
+        "selector": "svg.",
+        "viewBox": "0 0 121 32",
+        "dimensions": {
+          "width": 121,
+          "height": 32
+        },
+        "fill": "none",
+        "paths": [
+          {
+            "d": "M15.5602 30.6244C23.6368 30.6244 30.1819 24.0766 30.1819 16C30.1819 7.92341 23.6368 1.37564 15.5602 1.37564C7.48363 1.37564 0.935852 7.92341 0.935852 16C0.935852 24.0766 7.48363 30.6244 15.5602 30.6244ZM7.45945 15.2316C7.47826 20.7396 11.6589 24.1682 15.6757 24.1545C20.6356 24.1384 23.5695 20.0651 23.5588 16.3466C23.5453 12.6307 21.5249 9.94388 17.0728 8.8584C17.0621 8.8127 17.0541 8.71327 17.0541 8.61929C17.046 5.81155 19.1632 3.33432 21.8232 2.78351C21.5733 2.69753 21.1622 2.66534 20.7699 2.66534C17.7285 2.67609 14.3726 3.97921 11.9223 6.00507C9.41277 8.08466 7.446 11.591 7.45945 15.2316Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M39.6261 22.0561L35.1552 11.3867H38.0758L40.8647 18.4718L43.5676 11.3867H46.3565L42.0173 22.0561H39.6261Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M54.1376 16.6664C54.1376 16.223 54.0865 15.8012 53.9817 15.4009C53.8796 15.0005 53.7238 14.6566 53.5169 14.3691C53.31 14.079 53.0601 13.8506 52.7646 13.6813C52.469 13.5093 52.1224 13.4234 51.7248 13.4234C51.3271 13.4234 50.9779 13.5094 50.685 13.6813C50.3894 13.8505 50.1369 14.079 49.9327 14.3691C49.7258 14.6566 49.57 15.0005 49.4679 15.4009C49.3631 15.8012 49.312 16.223 49.312 16.6664C49.312 17.1258 49.3631 17.553 49.4679 17.9453C49.57 18.3376 49.7204 18.6815 49.9193 18.977C50.1181 19.2726 50.3706 19.5063 50.6743 19.6783C50.9752 19.8475 51.3271 19.9335 51.7248 19.9335C52.1224 19.9335 52.469 19.8475 52.7646 19.6783C53.0601 19.5063 53.31 19.2726 53.5169 18.977C53.7238 18.6815 53.8796 18.3376 53.9817 17.9453C54.0865 17.553 54.1376 17.1258 54.1376 16.6664ZM56.8378 16.6781C56.8378 17.3739 56.7303 18.0564 56.5181 18.7281C56.3031 19.3998 55.9861 19.9989 55.5643 20.5309C55.1451 21.0629 54.6131 21.4901 53.971 21.8153C53.3288 22.1404 52.5792 22.3016 51.7248 22.3016C50.8677 22.3016 50.1181 22.1403 49.4786 21.8153C48.8365 21.4902 48.3045 21.0629 47.8827 20.531C47.4635 19.999 47.1465 19.3998 46.9315 18.7281C46.7193 18.0564 46.6118 17.3739 46.6118 16.6781C46.6118 15.9849 46.7193 15.3078 46.9315 14.6414C47.1465 13.9778 47.4635 13.384 47.8827 12.8601C48.3045 12.3362 48.8365 11.917 49.4786 11.6C50.1181 11.2829 50.8677 11.1217 51.7248 11.1217C52.5792 11.1217 53.3261 11.283 53.9602 11.6C54.5943 11.917 55.1263 12.3362 55.5535 12.8601C55.9834 13.384 56.3031 13.9778 56.5181 14.6414C56.7303 15.3078 56.8378 15.9849 56.8378 16.6781Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M65.0837 13.735C64.5544 13.5281 64.0627 13.4233 63.6059 13.4233C63.1384 13.4233 62.7327 13.5148 62.3969 13.692C62.0583 13.8692 61.7789 14.1084 61.5586 14.412C61.3382 14.7157 61.1743 15.0569 61.0642 15.4357C60.954 15.8119 60.8976 16.2015 60.8976 16.6018C60.8976 17.0451 60.9459 17.4696 61.0427 17.878C61.1367 18.2838 61.2845 18.6411 61.4833 18.9447C61.6795 19.2483 61.9293 19.4928 62.2303 19.6782C62.5312 19.8609 62.8885 19.955 63.2996 19.955C63.6382 19.955 63.9821 19.861 64.334 19.6782C64.686 19.4928 64.9359 19.2725 65.0837 19.0226L65.0837 13.735ZM65.304 22.056L65.1938 21.2393C64.944 21.5187 64.6135 21.7659 64.1997 21.9781C63.7886 22.1931 63.3023 22.3006 62.7434 22.3006C62.01 22.3006 61.3597 22.1448 60.8036 21.8357C60.242 21.5268 59.7718 21.113 59.3903 20.5971C59.0088 20.0813 58.7159 19.4821 58.5171 18.8023C58.3209 18.1252 58.2215 17.4159 58.2215 16.6771C58.2215 15.9839 58.3236 15.3041 58.5278 14.6404C58.7347 13.9768 59.0464 13.383 59.4655 12.8591C59.8874 12.3352 60.4113 11.916 61.0454 11.599C61.6768 11.2819 62.421 11.1207 63.2727 11.1207C63.8316 11.1207 64.4361 11.2254 65.0837 11.4297V7.29199H67.8269V22.056H65.304Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M75.5542 17.0532C75.2586 17.0688 74.9523 17.0963 74.6407 17.1312C74.329 17.1688 74.0334 17.2172 73.7513 17.2763C73.1549 17.3944 72.7438 17.596 72.5127 17.8835C72.2843 18.1737 72.1688 18.4854 72.1688 18.8266C72.1688 19.1785 72.2978 19.4634 72.5584 19.6783C72.819 19.8906 73.1844 19.998 73.66 19.998C74.0173 19.998 74.3639 19.9255 74.6971 19.7777C75.0303 19.6299 75.3177 19.4445 75.5542 19.2242V17.0532ZM75.7745 22.048L75.667 21.25C75.3688 21.5778 74.9927 21.8358 74.5332 22.0212C74.0738 22.2066 73.5713 22.3006 73.0232 22.3006C72.5638 22.3006 72.1204 22.2226 71.7013 22.0668C71.2768 21.9138 70.9033 21.6907 70.5782 21.4032C70.2531 21.1157 69.9898 20.7637 69.791 20.3419C69.5895 19.9201 69.4901 19.4445 69.4901 18.9125C69.4901 18.3832 69.5921 17.913 69.8017 17.5073C70.0086 17.1016 70.288 16.7604 70.6454 16.4783C71 16.1988 71.4084 15.9705 71.8679 15.7931C72.3246 15.6159 72.8083 15.4814 73.3107 15.3928C73.6654 15.3202 74.055 15.2664 74.4768 15.2288C74.8986 15.1912 75.2506 15.159 75.5327 15.1294V14.9736C75.5327 14.3825 75.3822 13.9633 75.0759 13.7108C74.7723 13.4609 74.3532 13.3346 73.8212 13.3346C73.5095 13.3346 73.2113 13.3722 72.9292 13.4475C72.6471 13.52 72.3972 13.6115 72.1742 13.7216C71.9512 13.8345 71.755 13.9446 71.5831 14.0547C71.4138 14.1649 71.2768 14.2643 71.172 14.353L70.2639 12.4292C70.3821 12.3245 70.5621 12.2008 70.8066 12.0531C71.0511 11.9053 71.3439 11.7602 71.6932 11.6205C72.0398 11.4807 72.4294 11.3625 72.8647 11.2658C73.3 11.1691 73.7701 11.1207 74.2699 11.1207C74.861 11.1207 75.401 11.1987 75.8874 11.3545C76.3737 11.5103 76.7955 11.7522 77.1502 12.0853C77.5021 12.4158 77.7789 12.8349 77.9804 13.3454C78.1792 13.8532 78.2786 14.4685 78.2786 15.1912V22.048H75.7745Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M86.7582 9.72629C86.6695 9.68339 86.4976 9.61886 86.2396 9.53814C85.979 9.45762 85.6378 9.41727 85.2079 9.41727C84.8264 9.41727 84.504 9.53289 84.246 9.76119C83.9881 9.98956 83.8591 10.363 83.8591 10.8789V11.3867H86.1617V13.6006H83.8806V22.056H81.1347V13.6006H79.7188V11.3867H81.1347V10.8117C81.1347 10.1185 81.2234 9.53281 81.4007 9.05187C81.578 8.57362 81.8252 8.18133 82.1423 7.88041C82.4593 7.57679 82.8328 7.3538 83.26 7.21408C83.6899 7.07428 84.1547 7.00449 84.6571 7.00449C85.3208 7.00449 85.8689 7.06629 86.3041 7.19263C86.7394 7.31897 86.9946 7.40221 87.0672 7.44789L86.7582 9.72629Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M94.241 16.6664C94.241 16.223 94.1873 15.8012 94.0852 15.4009C93.983 15.0005 93.8272 14.6566 93.6203 14.3691C93.4134 14.079 93.1636 13.8506 92.868 13.6813C92.5725 13.5093 92.2259 13.4234 91.8282 13.4234C91.4306 13.4234 91.0813 13.5094 90.7884 13.6813C90.4929 13.8505 90.2403 14.079 90.0334 14.3691C89.8292 14.6566 89.6734 15.0005 89.5686 15.4009C89.4665 15.8012 89.4155 16.223 89.4155 16.6664C89.4155 17.1258 89.4665 17.553 89.5686 17.9453C89.6734 18.3376 89.8239 18.6815 90.0227 18.977C90.2215 19.2726 90.4741 19.5063 90.775 19.6783C91.0786 19.8475 91.4306 19.9335 91.8282 19.9335C92.2259 19.9335 92.5725 19.8475 92.868 19.6783C93.1636 19.5063 93.4134 19.2726 93.6203 18.977C93.8272 18.6815 93.9831 18.3376 94.0852 17.9453C94.1873 17.553 94.241 17.1258 94.241 16.6664ZM96.9412 16.6781C96.9412 17.3739 96.8338 18.0564 96.6188 18.7281C96.4066 19.3998 96.0895 19.9989 95.6677 20.5309C95.2486 21.0629 94.7166 21.4901 94.0744 21.8153C93.4323 22.1404 92.6826 22.3016 91.8282 22.3016C90.9711 22.3016 90.2215 22.1403 89.582 21.8153C88.9399 21.4902 88.4079 21.0629 87.9861 20.531C87.5669 19.999 87.2499 19.3998 87.0349 18.7281C86.82 18.0564 86.7152 17.3739 86.7152 16.6781C86.7152 15.9849 86.82 15.3078 87.0349 14.6414C87.2499 13.9778 87.5669 13.384 87.9861 12.8601C88.4079 12.3362 88.9399 11.917 89.582 11.6C90.2215 11.2829 90.9711 11.1217 91.8282 11.1217C92.6826 11.1217 93.4296 11.283 94.0637 11.6C94.6977 11.917 95.2297 12.3362 95.6569 12.8601C96.0868 13.384 96.4066 13.9778 96.6188 14.6414C96.8338 15.3078 96.9412 15.9849 96.9412 16.6781Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M105.461 22.0561V15.9705C105.461 15.1591 105.292 14.5304 104.953 14.087C104.612 13.6464 104.142 13.4234 103.535 13.4234C103.108 13.4234 102.713 13.5335 102.353 13.7565C101.99 13.9769 101.675 14.2214 101.409 14.4874V22.0561H98.6662V11.3868H101.168L101.299 12.2278C101.729 11.8758 102.21 11.6017 102.75 11.411C103.288 11.2175 103.83 11.1235 104.376 11.1235C104.937 11.1235 105.453 11.2067 105.926 11.376C106.399 11.548 106.805 11.8166 107.143 12.1847C107.484 12.5528 107.745 13.0338 107.93 13.6222C108.113 14.2133 108.207 14.9226 108.207 15.7475V22.0561H105.461Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          },
+          {
+            "d": "M116.746 15.4385C116.716 15.0704 116.638 14.7479 116.512 14.4766C116.386 14.2025 116.23 13.9822 116.045 13.8129C115.859 13.641 115.66 13.5174 115.445 13.4341C115.228 13.3536 115.01 13.3132 114.787 13.3132C114.312 13.3132 113.86 13.4905 113.43 13.8452C113 14.1999 112.748 14.7291 112.673 15.4385H116.746ZM112.608 17.4079C112.667 18.308 112.947 18.9582 113.452 19.3558C113.954 19.7535 114.607 19.955 115.405 19.955C115.776 19.955 116.125 19.9201 116.45 19.8556C116.775 19.7885 117.066 19.705 117.318 19.6003C117.571 19.4982 117.786 19.3934 117.963 19.2913C118.14 19.1866 118.272 19.0898 118.363 19.0012L119.094 21.2393C118.989 21.3118 118.823 21.4113 118.594 21.5375C118.366 21.6639 118.081 21.7793 117.743 21.8922C117.404 22.0023 117.004 22.0964 116.547 22.1797C116.09 22.2602 115.588 22.3005 115.042 22.3005C114.346 22.3005 113.688 22.1904 113.06 21.9701C112.433 21.7471 111.883 21.4032 111.412 20.9383C110.94 20.4735 110.563 19.8958 110.284 19.2027C110.002 18.5094 109.862 17.6819 109.862 16.7227C109.862 15.8226 109.991 15.0247 110.249 14.3315C110.507 13.6383 110.862 13.0552 111.31 12.5823C111.762 12.1121 112.286 11.7494 112.882 11.4968C113.481 11.247 114.118 11.1207 114.798 11.1207C115.478 11.1207 116.104 11.2336 116.681 11.4538C117.256 11.6742 117.753 12.0181 118.175 12.4829C118.594 12.9477 118.928 13.5496 119.169 14.2884C119.414 15.0246 119.535 15.9033 119.535 16.9215V17.4079L112.608 17.4079Z",
+            "fill": "#0D1117",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [
+          {
+            "type": "rect",
+            "x": null,
+            "y": null,
+            "width": "120.471",
+            "height": "32",
+            "rx": null
+          }
+        ],
+        "complexity": 10,
+        "usageCount": 2,
+        "selectors": [
+          "svg.",
+          "svg."
+        ]
+      },
+      {
+        "selector": "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "none",
+        "paths": [
+          {
+            "d": "M7.28033 3.21967C6.98744 2.92678 6.51256 2.92678 6.21967 3.21967C5.92678 3.51256 5.92678 3.98744 6.21967 4.28033L7.28033 3.21967ZM11 8L11.5303 8.53033C11.8232 8.23744 11.8232 7.76256 11.5303 7.46967L11 8ZM6.21967 11.7197C5.92678 12.0126 5.92678 12.4874 6.21967 12.7803C6.51256 13.0732 6.98744 13.0732 7.28033 12.7803L6.21967 11.7197ZM6.21967 4.28033L10.4697 8.53033L11.5303 7.46967L7.28033 3.21967L6.21967 4.28033ZM10.4697 7.46967L6.21967 11.7197L7.28033 12.7803L11.5303 8.53033L10.4697 7.46967Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "M1.75 8H11",
+            "fill": "currentColor",
+            "stroke": "currentColor"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 18,
+        "selectors": [
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9",
+          "svg.Primer_Brand__ExpandableArrow-module__ExpandableArrow___rkfek.Primer_Brand__Link-module__Link-arrow___HBMJ9"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-plus",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 8,
+        "selectors": [
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus",
+          "svg.octicon.octicon-plus"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-arrow-up",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M3.47 7.78a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0l4.25 4.25a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018L9 4.81v7.44a.75.75 0 0 1-1.5 0V4.81L4.53 7.78a.75.75 0 0 1-1.06 0Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-arrow-up"
+        ]
+      },
+      {
+        "selector": "svg.footer-logo-mktg.d-block",
+        "viewBox": "0 0 367.4 90",
+        "dimensions": {
+          "width": 122,
+          "height": 30
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "m46.1 0c-25.5 0-46.1 20.6-46.1 46.1 0 20.4 13.2 37.7 31.5 43.8 2.3.4 3.2-1 3.2-2.2 0-1.1-.1-4.7-.1-8.6-11.6 2.1-14.6-2.8-15.5-5.4-.5-1.3-2.8-5.4-4.7-6.5-1.6-.9-3.9-3-.1-3.1 3.6-.1 6.2 3.3 7.1 4.7 4.2 7 10.8 5 13.4 3.8.4-3 1.6-5 2.9-6.2-10.3-1.2-21-5.1-21-22.8 0-5 1.8-9.2 4.7-12.4-.5-1.2-2.1-5.9.5-12.2 0 0 3.9-1.2 12.7 4.7 3.7-1 7.6-1.6 11.5-1.6s7.8.5 11.5 1.6c8.8-6 12.7-4.7 12.7-4.7 2.5 6.3.9 11.1.5 12.2 2.9 3.2 4.7 7.3 4.7 12.4 0 17.7-10.8 21.6-21.1 22.8 1.7 1.4 3.1 4.2 3.1 8.5 0 6.2-.1 11.1-.1 12.7 0 1.2.9 2.7 3.2 2.2 18.2-6.1 31.4-23.4 31.4-43.8.3-25.4-20.4-46-45.9-46z",
+            "fill": "currentColor",
+            "stroke": "none"
+          },
+          {
+            "d": "m221.6 67.1h-.1zm0 0c-.5 0-1.8.3-3.2.3-4.4 0-5.9-2-5.9-4.6v-17.5h8.9c.5 0 .9-.4.9-1.1v-9.5c0-.5-.4-.9-.9-.9h-8.9v-11.7c0-.4-.3-.7-.8-.7h-12c-.5 0-.8.3-.8.7v12.1s-6.1 1.5-6.5 1.6-.7.5-.7.9v7.6c0 .6.4 1.1.9 1.1h6.2v18.3c0 13.6 9.5 15 16 15 3 0 6.5-.9 7.1-1.2.3-.1.5-.5.5-.9v-8.4c.1-.6-.3-1-.8-1.1zm132.2-12.2c0-10.1-4.1-11.4-8.4-11-3.3.2-6 1.9-6 1.9v19.6s2.7 1.9 6.8 2c5.8.2 7.6-1.9 7.6-12.5zm13.6-.9c0 19.1-6.2 24.6-17 24.6-9.1 0-14.1-4.6-14.1-4.6s-.2 2.6-.5 2.9c-.2.3-.4.4-.8.4h-8.3c-.6 0-1.1-.4-1.1-.9l.1-62c0-.5.4-.9.9-.9h11.9c.5 0 .9.4.9.9l-.1 20.9s4.6-3 11.3-3h.1c6.8-0 16.7 2.5 16.7 21.7zm-48.7-20.2h-11.7c-.6 0-.9.4-.9 1.1v30.3s-3.1 2.2-7.3 2.2-5.4-1.9-5.4-6.1v-26.5c0-.5-.4-.9-.9-.9h-11.9c-.5 0-.9.4-.9.9v28.5c0 12.3 6.9 15.3 16.3 15.3 7.8 0 14.1-4.3 14.1-4.3s.3 2.2.4 2.5.5.5.9.5h7.5c.6 0 .9-.4.9-.9l.1-41.7c-.1-.4-.6-.9-1.2-.9zm-132.2 0h-11.9c-.5 0-.9.5-.9 1.1v40.9c0 1.1.7 1.5 1.7 1.5h10.7c1.1 0 1.4-.5 1.4-1.5v-41.1c0-.5-.5-.9-1-.9zm-5.8-18.9c-4.3 0-7.7 3.4-7.7 7.7s3.4 7.7 7.7 7.7c4.2 0 7.6-3.4 7.6-7.7s-3.4-7.7-7.6-7.7zm92-1.4h-11.8c-.5 0-.9.4-.9.9v22.8h-18.5v-22.7c0-.5-.4-.9-.9-.9h-11.9c-.5 0-.9.4-.9.9v62c0 .5.5.9.9.9h11.9c.5 0 .9-.4.9-.9v-26.6h18.5l-.1 26.5c0 .5.4.9.9.9h11.9c.5 0 .9-.4.9-.9v-62c0-.4-.4-.9-.9-.9zm-105.3 27.5v32c0 .2-.1.6-.3.7 0 0-7 5-18.5 5-13.9 0-30.3-4.4-30.3-33 0-28.7 14.4-34.6 28.4-34.5 12.2 0 17.1 2.7 17.8 3.2.2.3.3.5.3.8l-2.3 9.9c0 .5-.5 1.1-1.1.9-2-.6-5-1.8-12.1-1.8-8.2 0-17 2.3-17 20.8s8.4 20.6 14.4 20.6c5.1 0 7-.6 7-.6v-12.8h-8.2c-.6 0-1.1-.4-1.1-.9v-10.3c0-.5.4-.9 1.1-.9h20.9c.6-.1 1 .4 1 .9z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 2,
+        "usageCount": 1,
+        "selectors": [
+          "svg.footer-logo-mktg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 19 18",
+        "dimensions": {
+          "width": 19,
+          "height": 18
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M3.94 2A2 2 0 1 1 2 0a2 2 0 0 1 1.94 2zM4 5.48H0V18h4zm6.32 0H6.34V18h3.94v-6.57c0-3.66 4.77-4 4.77 0V18H19v-7.93c0-6.17-7.06-5.94-8.72-2.91z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 18,
+          "height": 18
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 19.17 13.6",
+        "dimensions": {
+          "width": 23,
+          "height": 16
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M18.77 2.13A2.4 2.4 0 0 0 17.09.42C15.59 0 9.58 0 9.58 0a57.55 57.55 0 0 0-7.5.4A2.49 2.49 0 0 0 .39 2.13 26.27 26.27 0 0 0 0 6.8a26.15 26.15 0 0 0 .39 4.67 2.43 2.43 0 0 0 1.69 1.71c1.52.42 7.5.42 7.5.42a57.69 57.69 0 0 0 7.51-.4 2.4 2.4 0 0 0 1.68-1.71 25.63 25.63 0 0 0 .4-4.67 24 24 0 0 0-.4-4.69zM7.67 9.71V3.89l5 2.91z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 1200 1227",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "currentColor",
+        "paths": [
+          {
+            "d": "M714.163 519.284 1160.89 0h-105.86L667.137 450.887 357.328 0H0l468.492 681.821L0 1226.37h105.866l409.625-476.152 327.181 476.152H1200L714.137 519.284h.026ZM569.165 687.828l-47.468-67.894-377.686-540.24h162.604l304.797 435.991 47.468 67.894 396.2 566.721H892.476L569.165 687.854v-.026Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 18,
+          "height": 18
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 24 24",
+        "dimensions": {
+          "width": 18,
+          "height": 18
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.d-block",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 20,
+          "height": 20
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.d-block"
+        ]
+      },
+      {
+        "selector": "svg.octicon.octicon-globe.mr-1.color-fg-muted.locale-icon",
+        "viewBox": "0 0 16 16",
+        "dimensions": {
+          "width": 16,
+          "height": 16
+        },
+        "fill": "rgb(0, 0, 0)",
+        "paths": [
+          {
+            "d": "M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM5.78 8.75a9.64 9.64 0 0 0 1.363 4.177c.255.426.542.832.857 1.215.245-.296.551-.705.857-1.215A9.64 9.64 0 0 0 10.22 8.75Zm4.44-1.5a9.64 9.64 0 0 0-1.363-4.177c-.307-.51-.612-.919-.857-1.215a9.927 9.927 0 0 0-.857 1.215A9.64 9.64 0 0 0 5.78 7.25Zm-5.944 1.5H1.543a6.507 6.507 0 0 0 4.666 5.5c-.123-.181-.24-.365-.352-.552-.715-1.192-1.437-2.874-1.581-4.948Zm-2.733-1.5h2.733c.144-2.074.866-3.756 1.58-4.948.12-.197.237-.381.353-.552a6.507 6.507 0 0 0-4.666 5.5Zm10.181 1.5c-.144 2.074-.866 3.756-1.58 4.948-.12.197-.237.381-.353.552a6.507 6.507 0 0 0 4.666-5.5Zm2.733-1.5a6.507 6.507 0 0 0-4.666-5.5c.123.181.24.365.353.552.714 1.192 1.436 2.874 1.58 4.948Z",
+            "fill": "currentColor",
+            "stroke": "none"
+          }
+        ],
+        "shapes": [],
+        "complexity": 1,
+        "usageCount": 1,
+        "selectors": [
+          "svg.octicon.octicon-globe.mr-1.color-fg-muted.locale-icon"
+        ]
+      }
+    ],
+    "fontIcons": [],
+    "summary": {
+      "uniqueSvg": 37,
+      "uniqueFontIcons": 0,
+      "totalSvg": 90,
+      "totalFontIcons": 0,
+      "fontFamilies": []
+    }
+  },
+  "summary": {
+    "totalElements": 109,
+    "classified": {
+      "buttons": 76,
+      "inputs": 2,
+      "cards": 1,
+      "links": 14,
+      "navigation": 0,
+      "dialogs": 0,
+      "tabs": 0,
+      "other": 16
+    },
+    "icons": {
+      "svg": 37,
+      "fontIcons": 0,
+      "families": []
+    },
+    "reviewRequired": 80
+  }
+}

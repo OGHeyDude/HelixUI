@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "url": "https://example.com/",
+    "extractedAt": "2026-01-27T09:02:37.470Z",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "colors": {
+    "primary": [
+      {
+        "value": "#000000",
+        "frequency": 30,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#334488",
+        "frequency": 5,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#eeeeee",
+        "frequency": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ],
+    "backgrounds": [
+      {
+        "value": "#eeeeee",
+        "frequency": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ],
+    "text": [
+      {
+        "value": "#000000",
+        "frequency": 30,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#334488",
+        "frequency": 5,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      }
+    ],
+    "borders": [
+      {
+        "value": "#000000",
+        "frequency": 30,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#334488",
+        "frequency": 5,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      }
+    ],
+    "all": [
+      {
+        "value": "#000000",
+        "frequency": 30,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#334488",
+        "frequency": 5,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#eeeeee",
+        "frequency": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "typography": {
+    "headings": [
+      {
+        "fontFamily": {
+          "primary": "system-ui",
+          "fallbacks": [
+            "sans-serif"
+          ],
+          "category": "system-ui"
+        },
+        "fontSize": 24,
+        "fontWeight": 700,
+        "lineHeight": 29,
+        "letterSpacing": 0,
+        "frequency": 1
+      }
+    ],
+    "body": [
+      {
+        "fontFamily": {
+          "primary": "system-ui",
+          "fallbacks": [
+            "sans-serif"
+          ],
+          "category": "system-ui"
+        },
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 5
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 1
+      }
+    ],
+    "all": [
+      {
+        "fontFamily": {
+          "primary": "system-ui",
+          "fallbacks": [
+            "sans-serif"
+          ],
+          "category": "system-ui"
+        },
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 5
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 1
+      },
+      {
+        "fontFamily": {
+          "primary": "system-ui",
+          "fallbacks": [
+            "sans-serif"
+          ],
+          "category": "system-ui"
+        },
+        "fontSize": 24,
+        "fontWeight": 700,
+        "lineHeight": 29,
+        "letterSpacing": 0,
+        "frequency": 1
+      }
+    ]
+  },
+  "spacing": {
+    "scale": [
+      16,
+      162,
+      384
+    ],
+    "tokens": [
+      {
+        "value": 16,
+        "frequency": 6,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 162,
+        "frequency": 2,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 384,
+        "frequency": 2,
+        "contexts": [
+          "margin"
+        ]
+      }
+    ]
+  },
+  "borderRadius": {
+    "scale": [],
+    "tokens": []
+  },
+  "shadows": []
+}

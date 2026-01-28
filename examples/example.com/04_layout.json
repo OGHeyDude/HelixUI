@@ -1,0 +1,41 @@
+{
+  "grid": {
+    "primary": null,
+    "all": []
+  },
+  "breakpoints": {
+    "detected": [],
+    "summary": {
+      "mobile": {
+        "count": 0,
+        "values": []
+      },
+      "tablet": {
+        "count": 0,
+        "values": []
+      },
+      "desktop": {
+        "count": 0,
+        "values": []
+      }
+    },
+    "warnings": []
+  },
+  "regions": {
+    "header": null,
+    "footer": null,
+    "main": null
+  },
+  "containers": [],
+  "meta": {
+    "extractedAt": "2026-01-27T09:02:37.484Z",
+    "elementsScanned": 11,
+    "stats": {
+      "totalGrids": 0,
+      "cssGridCount": 0,
+      "flexCount": 0,
+      "containerCount": 0,
+      "breakpointCount": 0
+    }
+  }
+}

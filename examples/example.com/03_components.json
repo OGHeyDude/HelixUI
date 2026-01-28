@@ -1,0 +1,50 @@
+{
+  "components": {
+    "buttons": [],
+    "inputs": [],
+    "cards": [],
+    "navigation": [],
+    "dialogs": [],
+    "tabs": [],
+    "links": {
+      "count": 1,
+      "samples": [
+        {
+          "selector": "body > div > p:nth-of-type(2) > a",
+          "text": "Learn more",
+          "score": 35
+        }
+      ]
+    }
+  },
+  "icons": {
+    "svg": [],
+    "fontIcons": [],
+    "summary": {
+      "uniqueSvg": 0,
+      "uniqueFontIcons": 0,
+      "totalSvg": 0,
+      "totalFontIcons": 0,
+      "fontFamilies": []
+    }
+  },
+  "summary": {
+    "totalElements": 1,
+    "classified": {
+      "buttons": 0,
+      "inputs": 0,
+      "cards": 0,
+      "links": 1,
+      "navigation": 0,
+      "dialogs": 0,
+      "tabs": 0,
+      "other": 0
+    },
+    "icons": {
+      "svg": 0,
+      "fontIcons": 0,
+      "families": []
+    },
+    "reviewRequired": 0
+  }
+}

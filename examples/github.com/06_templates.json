@@ -1,0 +1,282 @@
+{
+  "hero": {
+    "detected": true,
+    "selector": "div.d-flex",
+    "height": 1858,
+    "hasHeading": true,
+    "headingText": "Search code, repositories, users, issues, pull requests...",
+    "hasCta": true,
+    "ctaText": "",
+    "hasImage": false,
+    "position": 114
+  },
+  "sections": [
+    {
+      "position": 1,
+      "selector": "#hero",
+      "height": 2068,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 2,
+      "selector": "#automation",
+      "height": 8075,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 3,
+      "selector": "#security",
+      "height": 4565,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 4,
+      "selector": "#collaboration",
+      "height": 2206,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 5,
+      "selector": "#customer-stories",
+      "height": 759,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 6,
+      "selector": "#cta",
+      "height": 1365,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 7,
+      "selector": "section.Primer_Brand__CTABanner-module__CTABanner___m0t8s",
+      "height": 141,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 8,
+      "selector": "section.col-12",
+      "height": 145,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 9,
+      "selector": "div.d-flex",
+      "height": 1858,
+      "isAboveFold": true,
+      "hasBackground": false
+    },
+    {
+      "position": 10,
+      "selector": "div.NavDropdown-module__dropdown--Ig57Y",
+      "height": 455,
+      "isAboveFold": true,
+      "hasBackground": false
+    },
+    {
+      "position": 11,
+      "selector": "div.lp-HeroCarousel-content",
+      "height": 172,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 12,
+      "selector": "div.Toggle",
+      "height": 175,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 13,
+      "selector": "div.lp-Cta-mascots-wrap",
+      "height": 1204,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 14,
+      "selector": "div.Primer_Brand__CTABanner-module__CTABanner-content___sZo6_",
+      "height": 141,
+      "isAboveFold": false,
+      "hasBackground": false
+    },
+    {
+      "position": 15,
+      "selector": "div.d-flex",
+      "height": 1013,
+      "isAboveFold": false,
+      "hasBackground": false
+    }
+  ],
+  "rhythm": {
+    "pattern": "varied",
+    "description": "mixed section styles"
+  },
+  "cardGrids": [
+    {
+      "selector": "[class*=\"grid\"] > div",
+      "cardCount": 33,
+      "columns": 1,
+      "layoutType": "block"
+    },
+    {
+      "selector": "[class*=\"row\"] > div",
+      "cardCount": 12,
+      "columns": 1,
+      "layoutType": "block"
+    }
+  ],
+  "featureBlocks": [],
+  "ctas": [
+    {
+      "text": "Toggle navigation",
+      "position": "header",
+      "isPrimary": true,
+      "top": 93
+    },
+    {
+      "text": "Platform",
+      "position": "header",
+      "isPrimary": false,
+      "top": 202
+    },
+    {
+      "text": "Solutions",
+      "position": "hero",
+      "isPrimary": false,
+      "top": 679
+    },
+    {
+      "text": "Resources",
+      "position": "hero",
+      "isPrimary": false,
+      "top": 1025
+    },
+    {
+      "text": "Open Source",
+      "position": "body",
+      "isPrimary": true,
+      "top": 1371
+    },
+    {
+      "text": "Enterprise",
+      "position": "body",
+      "isPrimary": false,
+      "top": 1598
+    },
+    {
+      "text": "Search or jump to...",
+      "position": "body",
+      "isPrimary": true,
+      "top": 1790
+    },
+    {
+      "text": "Resetting focus",
+      "position": "body",
+      "isPrimary": true,
+      "top": 1951
+    },
+    {
+      "text": "Sign up for GitHub",
+      "position": "body",
+      "isPrimary": true,
+      "top": 2107
+    },
+    {
+      "text": "Collaborate",
+      "position": "body",
+      "isPrimary": false,
+      "top": 2689
+    },
+    {
+      "text": "Automate",
+      "position": "body",
+      "isPrimary": false,
+      "top": 2689
+    },
+    {
+      "text": "Secure",
+      "position": "body",
+      "isPrimary": false,
+      "top": 2689
+    },
+    {
+      "text": "Code",
+      "position": "body",
+      "isPrimary": false,
+      "top": 2710
+    },
+    {
+      "text": "Automate your path to producti",
+      "position": "body",
+      "isPrimary": true,
+      "top": 11591
+    },
+    {
+      "text": "Code instantly from anywhere",
+      "position": "body",
+      "isPrimary": true,
+      "top": 11733
+    },
+    {
+      "text": "Keep momentum on the go",
+      "position": "body",
+      "isPrimary": true,
+      "top": 11874
+    },
+    {
+      "text": "Shape your toolchain",
+      "position": "body",
+      "isPrimary": true,
+      "top": 12015
+    },
+    {
+      "text": "Keep track of your tasks",
+      "position": "body",
+      "isPrimary": true,
+      "top": 18403
+    },
+    {
+      "text": "Share ideas and ask questions",
+      "position": "body",
+      "isPrimary": true,
+      "top": 18544
+    },
+    {
+      "text": "Review code changes together",
+      "position": "body",
+      "isPrimary": true,
+      "top": 18685
+    }
+  ],
+  "archetype": {
+    "type": "landing",
+    "confidence": 100,
+    "scores": {
+      "landing": 50,
+      "product": 0,
+      "blog": 0,
+      "docs": 20,
+      "ecommerce": 25,
+      "portfolio": 0,
+      "corporate": 0
+    }
+  },
+  "summary": {
+    "sectionCount": 15,
+    "ctaCount": 20,
+    "primaryCtaCount": 12,
+    "cardGridCount": 2,
+    "featureBlockCount": 0,
+    "hasHero": true
+  }
+}

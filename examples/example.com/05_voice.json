@@ -1,0 +1,48 @@
+{
+  "casing": {
+    "titleCase": 1,
+    "sentenceCase": 2,
+    "allCaps": 0,
+    "lowercase": 0,
+    "mixed": 0
+  },
+  "copyLength": {
+    "short": 2,
+    "medium": 0,
+    "long": 1,
+    "averageLength": 42
+  },
+  "contractions": {
+    "used": false,
+    "count": 0,
+    "examples": []
+  },
+  "emoji": {
+    "present": false,
+    "count": 0,
+    "unique": []
+  },
+  "punctuation": {
+    "exclamation": 0,
+    "question": 0,
+    "ellipsis": 0,
+    "period": 2,
+    "comma": 0
+  },
+  "formality": {
+    "score": 50,
+    "indicators": []
+  },
+  "byContext": {
+    "headings": 1,
+    "buttons": 0,
+    "links": 1,
+    "navigation": 0,
+    "body": 1
+  },
+  "summary": {
+    "totalTextNodes": 3,
+    "analyzedChars": 127,
+    "dominantCasing": "sentenceCase"
+  }
+}

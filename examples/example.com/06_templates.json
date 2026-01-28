@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "detected": false,
+    "height": 0,
+    "hasCta": false,
+    "hasImage": false,
+    "hasHeading": false
+  },
+  "sections": [],
+  "rhythm": {
+    "pattern": "none",
+    "description": "insufficient sections"
+  },
+  "cardGrids": [],
+  "featureBlocks": [],
+  "ctas": [],
+  "archetype": {
+    "type": "unknown",
+    "confidence": 0,
+    "scores": {
+      "landing": 0,
+      "product": 0,
+      "blog": 0,
+      "docs": 0,
+      "ecommerce": 0,
+      "portfolio": 0,
+      "corporate": 0
+    }
+  },
+  "summary": {
+    "sectionCount": 0,
+    "ctaCount": 0,
+    "primaryCtaCount": 0,
+    "cardGridCount": 0,
+    "featureBlockCount": 0,
+    "hasHero": false
+  }
+}

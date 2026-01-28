@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "extraction": {
+    "source_url": "https://example.com",
+    "final_url": "https://example.com/",
+    "timestamp": "2026-01-27T09:02:34.798Z",
+    "duration_ms": 3125,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36 Edg/121.0.0.0"
+  },
+  "status": {
+    "success": true,
+    "blocked": false,
+    "partial_data": false
+  },
+  "warnings": [],
+  "files": {
+    "tokens": "01_tokens.json",
+    "components": "02_components.json",
+    "layout": "03_layout.json",
+    "voice": "04_voice.json",
+    "templates": "05_templates.json",
+    "review": "99_review.json"
+  }
+}

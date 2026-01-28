@@ -1,0 +1,442 @@
+{
+  "meta": {
+    "url": "https://github.com/",
+    "extractedAt": "2026-01-27T09:04:01.501Z",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "colors": {
+    "primary": [
+      {
+        "value": "#000000",
+        "frequency": 4402,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#0000ee",
+        "frequency": 2305,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#efefef",
+        "frequency": 35,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "value": "#808080",
+        "frequency": 10,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#767676",
+        "frequency": 8,
+        "contexts": [
+          "border"
+        ]
+      }
+    ],
+    "backgrounds": [
+      {
+        "value": "#efefef",
+        "frequency": 35,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "value": "#ffffff",
+        "frequency": 2,
+        "contexts": [
+          "background"
+        ]
+      }
+    ],
+    "text": [
+      {
+        "value": "#000000",
+        "frequency": 4402,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#0000ee",
+        "frequency": 2305,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#808080",
+        "frequency": 10,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      }
+    ],
+    "borders": [
+      {
+        "value": "#000000",
+        "frequency": 4402,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#0000ee",
+        "frequency": 2305,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#808080",
+        "frequency": 10,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#767676",
+        "frequency": 8,
+        "contexts": [
+          "border"
+        ]
+      }
+    ],
+    "all": [
+      {
+        "value": "#000000",
+        "frequency": 4402,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#0000ee",
+        "frequency": 2305,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#efefef",
+        "frequency": 35,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "value": "#808080",
+        "frequency": 10,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "value": "#767676",
+        "frequency": 8,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "value": "#ffffff",
+        "frequency": 2,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "typography": {
+    "headings": [
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 32,
+        "fontWeight": 700,
+        "lineHeight": 38,
+        "letterSpacing": 0,
+        "frequency": 2
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 24,
+        "fontWeight": 700,
+        "lineHeight": 29,
+        "letterSpacing": 0,
+        "frequency": 14
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 19,
+        "fontWeight": 700,
+        "lineHeight": 23,
+        "letterSpacing": 0,
+        "frequency": 13
+      },
+      {
+        "fontFamily": {
+          "primary": "Arial",
+          "fallbacks": [],
+          "category": "sans-serif"
+        },
+        "fontSize": 16,
+        "fontWeight": 700,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 8
+      }
+    ],
+    "body": [
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 801
+      },
+      {
+        "fontFamily": {
+          "primary": "Arial",
+          "fallbacks": [],
+          "category": "sans-serif"
+        },
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": 16,
+        "letterSpacing": 0,
+        "frequency": 63
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": 16,
+        "letterSpacing": 0,
+        "frequency": 1
+      }
+    ],
+    "all": [
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 801
+      },
+      {
+        "fontFamily": {
+          "primary": "Arial",
+          "fallbacks": [],
+          "category": "sans-serif"
+        },
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": 16,
+        "letterSpacing": 0,
+        "frequency": 63
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 24,
+        "fontWeight": 700,
+        "lineHeight": 29,
+        "letterSpacing": 0,
+        "frequency": 14
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 19,
+        "fontWeight": 700,
+        "lineHeight": 23,
+        "letterSpacing": 0,
+        "frequency": 13
+      },
+      {
+        "fontFamily": {
+          "primary": "Arial",
+          "fallbacks": [],
+          "category": "sans-serif"
+        },
+        "fontSize": 16,
+        "fontWeight": 700,
+        "lineHeight": 19,
+        "letterSpacing": 0,
+        "frequency": 8
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 32,
+        "fontWeight": 700,
+        "lineHeight": 38,
+        "letterSpacing": 0,
+        "frequency": 2
+      },
+      {
+        "fontFamily": {
+          "primary": "Times New Roman",
+          "fallbacks": [],
+          "category": "serif"
+        },
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": 16,
+        "letterSpacing": 0,
+        "frequency": 1
+      }
+    ]
+  },
+  "spacing": {
+    "scale": [
+      1,
+      2,
+      6,
+      8,
+      12,
+      16,
+      19,
+      20,
+      21,
+      40
+    ],
+    "tokens": [
+      {
+        "value": 16,
+        "frequency": 90,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 1,
+        "frequency": 74,
+        "contexts": [
+          "padding"
+        ]
+      },
+      {
+        "value": 6,
+        "frequency": 70,
+        "contexts": [
+          "padding"
+        ]
+      },
+      {
+        "value": 40,
+        "frequency": 40,
+        "contexts": [
+          "padding",
+          "margin"
+        ]
+      },
+      {
+        "value": 20,
+        "frequency": 18,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 19,
+        "frequency": 16,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 8,
+        "frequency": 8,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 21,
+        "frequency": 4,
+        "contexts": [
+          "margin"
+        ]
+      },
+      {
+        "value": 2,
+        "frequency": 4,
+        "contexts": [
+          "padding"
+        ]
+      },
+      {
+        "value": 12,
+        "frequency": 1,
+        "contexts": [
+          "margin"
+        ]
+      }
+    ]
+  },
+  "borderRadius": {
+    "scale": [],
+    "tokens": []
+  },
+  "shadows": []
+}

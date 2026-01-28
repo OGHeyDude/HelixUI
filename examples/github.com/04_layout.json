@@ -1,0 +1,160 @@
+{
+  "grid": {
+    "primary": null,
+    "all": []
+  },
+  "breakpoints": {
+    "detected": [],
+    "summary": {
+      "mobile": {
+        "count": 0,
+        "values": []
+      },
+      "tablet": {
+        "count": 0,
+        "values": []
+      },
+      "desktop": {
+        "count": 0,
+        "values": []
+      }
+    },
+    "warnings": [
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/light-dac525bbd821.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/light_high_contrast-56ccf4057897.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/dark-784387e86ac0.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/dark_high_contrast-79bd5fd84a86.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/primer-primitives-c37d781e2da5.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/primer-dc3bfaf4b78e.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/global-b1fb78ab3bda.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/github-6d0965b43add.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/site-f5cc67eb9a08.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/landing-pages-157a54e2cd8a.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/home-ff0b11d57d95.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/primer-react.5bce0217e66f2d3c3166.module.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/landing-pages.c8a55bf36fa24b28392b.module.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/primer-react.5bce0217e66f2d3c3166.module.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/keyboard-shortcuts-dialog.29aaeaafa90f007c6f61.module.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/primer-react.5bce0217e66f2d3c3166.module.css",
+        "message": "Cannot access cross-origin stylesheet"
+      },
+      {
+        "type": "cross-origin",
+        "href": "https://github.githubassets.com/assets/marketing-navigation.2a752a3c708bb38a3035.module.css",
+        "message": "Cannot access cross-origin stylesheet"
+      }
+    ]
+  },
+  "regions": {
+    "header": {
+      "selector": "div.logged-out.env-production:nth-of-type(1) > div.position-relative.header-wrapper:nth-of-type(2) > header.HeaderMktg.header-logged-out",
+      "bounds": {
+        "x": 8,
+        "y": 46,
+        "width": 1904,
+        "height": 1926
+      },
+      "position": "static",
+      "isSticky": false,
+      "isFixed": false
+    },
+    "footer": {
+      "selector": "div.logged-out.env-production:nth-of-type(1) > footer.footer.pt-6",
+      "bounds": {
+        "x": 8,
+        "y": 21149,
+        "width": 1904,
+        "height": 1417
+      },
+      "position": "static",
+      "isSticky": false,
+      "isFixed": false
+    },
+    "main": {
+      "selector": "div.logged-out.env-production:nth-of-type(1) > div.application-main:nth-of-type(5) > main.font-mktg",
+      "bounds": {
+        "x": 8,
+        "y": 1993,
+        "width": 1904,
+        "height": 19136
+      },
+      "position": "static",
+      "isSticky": false,
+      "isFixed": false
+    }
+  },
+  "containers": [],
+  "meta": {
+    "extractedAt": "2026-01-27T09:04:01.599Z",
+    "elementsScanned": 1820,
+    "stats": {
+      "totalGrids": 0,
+      "cssGridCount": 0,
+      "flexCount": 0,
+      "containerCount": 0,
+      "breakpointCount": 0
+    }
+  }
+}

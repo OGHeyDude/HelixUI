@@ -1,0 +1,1368 @@
+{
+  "generated": "2026-01-27T09:04:04.212Z",
+  "source": "https://github.com/",
+  "items": [
+    {
+      "selector": "body.logged-out.env-production > div.logged-out.env-production:nth-of-type(1) > div.position-relative.header-wrapper:nth-of-type(2) > header.HeaderMktg.header-logged-out > button.HeaderMktg-backdrop.d-lg-none",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Toggle navigation",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(1) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Automate your path to production",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(2) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Code instantly from anywhere",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(3) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Keep momentum on the go",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(4) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Shape your toolchain",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(1) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Keep track of your tasks",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(2) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Share ideas and ask questions",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(3) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Review code changes together",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(2) > dl.lp-Accordion > div.lp-AccordionItem:nth-of-type(4) > dt > button.lp-AccordionDisclosure",
+      "type": "interactive",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Fund open source projects",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 0
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "nav:nth-of-type(1) > ul.list-style-none.d-flex > li:nth-of-type(6) > cookie-consent-link > button.Link--secondary.underline-on-hover",
+      "type": "interactive",
+      "score": 48,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Manage cookies",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 8
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "nav:nth-of-type(1) > ul.list-style-none.d-flex > li:nth-of-type(7) > cookie-consent-link > button.Link--secondary.underline-on-hover",
+      "type": "interactive",
+      "score": 48,
+      "confidence": "medium",
+      "tagName": "BUTTON",
+      "role": "",
+      "text": "Do not share my personal information",
+      "breakdown": {
+        "tag": 40,
+        "role": 0,
+        "events": 0,
+        "cursor": 0,
+        "classes": 8
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.position-relative.header-wrapper:nth-of-type(2) > header.HeaderMktg.header-logged-out > div.d-flex.flex-column > div.d-flex.flex-justify-between:nth-of-type(1) > a.mr-lg-3.color-fg-inherit",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub CopilotWrite better code with AI",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub SparkBuild and deploy intelligent apps",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub ModelsManage and compare prompts",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "MCP RegistryNewIntegrate external tools",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "ActionsAutomate any workflow",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "CodespacesInstant dev environments",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "IssuesPlan and track work",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Code ReviewManage code changes",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub Advanced SecurityFind and fix vulnerabilities",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Code securitySecure your code as you build",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Secret protectionStop leaks before they start",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Why GitHub",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Documentation",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Blog",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Changelog",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(4) > div.NavGroup-module__group--T925n.NavGroup-module__hasSeparator--AJeNz > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Marketplace",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavDropdown-module__container--bmXM2.js-details-container > div.NavDropdown-module__dropdown--Ig57Y > div.NavDropdown-module__trailingLinkContainer--MNB5T > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "View all features",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Enterprises",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Small and medium teams",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Startups",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Nonprofits",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "App Modernization",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "DevSecOps",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "DevOps",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "CI/CD",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "View all use cases",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Healthcare",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Financial services",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Manufacturing",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Government",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "View all industries",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavDropdown-module__container--bmXM2.js-details-container > div.NavDropdown-module__dropdown--Ig57Y > div.NavDropdown-module__trailingLinkContainer--MNB5T > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "View all solutions",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "AI",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Software Development",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "DevOps",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Security",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "View all topics",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Customer stories",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Events & webinars",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Ebooks & reports",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Business insights",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub Skills",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Customer support",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Community forum",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Trust center",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(5) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Partners",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub SponsorsFund open source developers",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Security Lab",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Maintainer Community",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Accelerator",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(4) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Archive Program",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(1) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Topics",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Trending",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(3) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Collections",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(1) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Enterprise platformAI-powered developer platform",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(2) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Copilot for BusinessEnterprise-grade AI features",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "li:nth-of-type(2) > div.NavGroup-module__group--T925n > ul.NavGroup-module__list--M8eGv > li:nth-of-type(3) > a.NavLink-module__link--n48VB",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Premium SupportEnterprise-grade 24/7 support",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div > nav.MarketingNavigation-module__nav--jA9Zq > ul.MarketingNavigation-module__list--r_vr2 > li:nth-of-type(6) > a.NavLink-module__link--n48VB.MarketingNavigation-module__navLink--U9Uuk",
+      "type": "button",
+      "score": 50,
+      "confidence": "high",
+      "tagName": "A",
+      "role": "",
+      "text": "Pricing",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 15
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.Primer_Brand__Grid-module__Grid___q48mT.lp-SectionTemplate-grid > div.Primer_Brand__Grid-module__Grid__column___HTpsw.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___brXS7:nth-of-type(1) > div.lp-SectionTemplate-content > div > a.Primer_Brand__Link-module__Link___lvKjM.Primer_Brand__Link-module__Link--accent___FWEDd",
+      "type": "link",
+      "score": 40,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "Explore GitHub Copilot",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 5
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.d-flex.flex-wrap > nav.col-6.col-sm-3:nth-of-type(1) > ul.list-style-none.color-fg-muted > li.lh-condensed.mb-3:nth-of-type(1) > a.Link--secondary",
+      "type": "link",
+      "score": 43,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "Features",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 8
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav:nth-of-type(1) > ul.list-style-none.d-flex > li:nth-of-type(3) > a.Link--secondary:nth-of-type(2)",
+      "type": "link",
+      "score": 43,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "(Updated 02/2024)02/2024",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 8
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(1) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub on LinkedIn",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(2) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "Instagram\n        GitHub on Instagram",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(3) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub on YouTube",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(4) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub on X",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(5) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "TikTok\n        GitHub on TikTok",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(6) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "Twitch\n        GitHub on Twitch",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    },
+    {
+      "selector": "div.container-xl.p-responsive > nav.footer-social.mt-3:nth-of-type(2) > ul.list-style-none.d-flex > li:nth-of-type(7) > a.footer-social-icon.d-block",
+      "type": "link",
+      "score": 45,
+      "confidence": "medium",
+      "tagName": "A",
+      "role": "",
+      "text": "GitHub’s organization on GitHub",
+      "breakdown": {
+        "tag": 10,
+        "role": 0,
+        "events": 15,
+        "cursor": 10,
+        "classes": 10
+      },
+      "reason": "Score in ambiguous range (40-50)"
+    }
+  ],
+  "count": 80,
+  "reason": "Elements with ambiguous classification scores (40-50)"
+}

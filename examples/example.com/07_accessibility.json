@@ -1,0 +1,30 @@
+{
+  "violations": [],
+  "passes": 8,
+  "incomplete": 0,
+  "inapplicable": 53,
+  "contrast": {
+    "issues": [],
+    "issueCount": 0,
+    "passRate": 100
+  },
+  "aria": {
+    "missingLabels": 0,
+    "missingRoles": 0
+  },
+  "images": {
+    "missingAlt": 0
+  },
+  "keyboard": {
+    "focusableCount": 1
+  },
+  "score": 100,
+  "wcagLevel": "AA",
+  "summary": {
+    "totalViolations": 0,
+    "criticalCount": 0,
+    "seriousCount": 0,
+    "moderateCount": 0,
+    "minorCount": 0
+  }
+}
