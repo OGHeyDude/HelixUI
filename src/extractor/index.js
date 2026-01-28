@@ -6,6 +6,9 @@ import { extractTokensFromPage, createEmptyTokens } from '../extractors/tokenExt
 import { extractPhysicsFromPage, createEmptyPhysics } from '../extractors/physics/index.js';
 import { extractComponentsFromPage, createEmptyComponents } from '../extractors/components/index.js';
 import { extractLayoutFromPage, createEmptyLayout } from '../extractors/layout/index.js';
+import { extractVoiceFromPage, createEmptyVoice } from '../extractors/voice/index.js';
+import { extractTemplatesFromPage, createEmptyTemplates } from '../extractors/template/index.js';
+import { extractAccessibilityFromPage, createEmptyAccessibility } from '../extractors/accessibility/index.js';
 
 /**
  * Main extraction function
@@ -14,8 +17,14 @@ import { extractLayoutFromPage, createEmptyLayout } from '../extractors/layout/i
  * 1. Launch stealth browser
  * 2. Navigate to URL
  * 3. Perform human-like mouse movement
- * 4. Extract design tokens (Phase 2+)
- * 5. Generate output files
+ * 4. Extract design tokens (Phase 2)
+ * 5. Capture interaction physics (Phase 3)
+ * 6. Classify components (Phase 4)
+ * 7. Extract layout (Phase 5)
+ * 8. Analyze voice patterns (Phase 6)
+ * 9. Detect templates (Phase 6)
+ * 10. Run accessibility audit (Phase 6)
+ * 11. Generate output files
  */
 export async function extract(url, options = {}) {
   const startTime = Date.now();
@@ -171,9 +180,92 @@ export async function extract(url, options = {}) {
       }
     }
 
+    // Extract voice patterns (Phase 6)
+    let voice;
+    if (!blocked && !options.skipVoice) {
+      try {
+        if (options.verbose) {
+          console.log('Analyzing voice patterns...');
+        }
+        voice = await extractVoiceFromPage(page, {
+          verbose: options.verbose,
+        });
+        if (options.verbose) {
+          console.log(`Voice: ${voice.summary.totalTextNodes} text nodes, formality ${voice.formality.score}/100`);
+        }
+      } catch (voiceError) {
+        warnings.push(`Voice extraction failed: ${voiceError.message}`);
+        voice = createEmptyVoice();
+      }
+    } else {
+      voice = createEmptyVoice();
+      if (options.skipVoice && options.verbose) {
+        console.log('Skipping voice extraction (--skip-voice flag)');
+      }
+    }
+
+    // Extract templates (Phase 6)
+    let templates;
+    if (!blocked && !options.skipTemplates) {
+      try {
+        if (options.verbose) {
+          console.log('Detecting template patterns...');
+        }
+        templates = await extractTemplatesFromPage(page, {
+          verbose: options.verbose,
+        });
+        if (options.verbose) {
+          console.log(`Template: ${templates.archetype.type} (${templates.archetype.confidence}% confidence)`);
+          console.log(`  Hero: ${templates.hero.detected ? 'yes' : 'no'}, Sections: ${templates.summary.sectionCount}, CTAs: ${templates.summary.ctaCount}`);
+        }
+      } catch (templateError) {
+        warnings.push(`Template extraction failed: ${templateError.message}`);
+        templates = createEmptyTemplates();
+      }
+    } else {
+      templates = createEmptyTemplates();
+      if (options.skipTemplates && options.verbose) {
+        console.log('Skipping template extraction (--skip-templates flag)');
+      }
+    }
+
+    // Extract accessibility data (Phase 6)
+    let accessibility;
+    if (!blocked && !options.skipAccessibility) {
+      try {
+        if (options.verbose) {
+          console.log('Running accessibility audit...');
+        }
+        accessibility = await extractAccessibilityFromPage(page, {
+          verbose: options.verbose,
+        });
+        if (options.verbose) {
+          console.log(`Accessibility: ${accessibility.score}/100 (${accessibility.wcagLevel})`);
+          if (accessibility.summary.criticalCount > 0) {
+            console.log(`  ${accessibility.summary.criticalCount} critical violations`);
+          }
+        }
+        // Add accessibility warnings to main warnings
+        if (accessibility.summary.criticalCount > 0) {
+          warnings.push(`${accessibility.summary.criticalCount} critical accessibility violations`);
+        }
+        if (accessibility.summary.seriousCount > 0) {
+          warnings.push(`${accessibility.summary.seriousCount} serious accessibility violations`);
+        }
+      } catch (accessibilityError) {
+        warnings.push(`Accessibility audit failed: ${accessibilityError.message}`);
+        accessibility = createEmptyAccessibility();
+      }
+    } else {
+      accessibility = createEmptyAccessibility();
+      if (options.skipAccessibility && options.verbose) {
+        console.log('Skipping accessibility audit (--skip-accessibility flag)');
+      }
+    }
+
     const endTime = Date.now();
 
-    // Generate metadata
+    // Generate metadata with accessibility score
     const meta = createMeta({
       sourceUrl: url,
       finalUrl,
@@ -182,7 +274,9 @@ export async function extract(url, options = {}) {
       blocked,
       startTime,
       endTime,
-      warnings
+      warnings,
+      accessibilityScore: accessibility.score,
+      wcagLevel: accessibility.wcagLevel,
     });
 
     // Validate meta
@@ -212,6 +306,15 @@ export async function extract(url, options = {}) {
     if (!options.skipLayout) {
       await writeJsonFile(outputPath, '04_layout.json', layout);
     }
+    if (!options.skipVoice) {
+      await writeJsonFile(outputPath, '05_voice.json', voice);
+    }
+    if (!options.skipTemplates) {
+      await writeJsonFile(outputPath, '06_templates.json', templates);
+    }
+    if (!options.skipAccessibility) {
+      await writeJsonFile(outputPath, '07_accessibility.json', accessibility);
+    }
 
     if (options.verbose) {
       console.log(`Duration: ${endTime - startTime}ms`);
@@ -228,6 +331,9 @@ export async function extract(url, options = {}) {
       physics,
       components,
       layout,
+      voice,
+      templates,
+      accessibility,
       reviewItems,
     };
   } finally {

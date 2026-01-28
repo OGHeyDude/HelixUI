@@ -1,49 +1,22 @@
-# Helix output
+# Development workspace (local only)
+.claude/
+
+# Output directories
 helix_output/
+test_output/
+dist/
 
 # Node
 node_modules/
-package-lock.json
 
-# H-Claude (Factory)
-.claude/context.yaml
-.claude/PM/CHANGELOG.md
-.claude/PM/BACKLOG.yaml
-.claude/PM/TEMP/
-.claude/PM/think-tank/*/
-.claude/PM/hc-glass/*/
-.claude/PM/red-team/*/
-.claude/PM/SSoT/ADRs/ADR-*.md
-.claude/PM/SSoT/UserStories/US-*.md
-.claude/PM/HC-LOG/*.md
-.claude/PM/GIT/GIT_PLAN.md
-.claude/PM/GIT/PROTOCOLS.md
-queue.json
+# Logs
+*.log
+logs/
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-.venv/
-venv/
-ENV/
+# Environment
+.env
+.env.local
+.env.*.local
 
 # IDE
 .idea/
@@ -56,11 +29,8 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-logs/
-
-# Environment
-.env
-.env.local
-.env.*.local
+# Backup files
+*.backup
+*.bak
+queue.json
+queue.json.*
